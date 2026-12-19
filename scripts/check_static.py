@@ -24,7 +24,15 @@ class Page(HTMLParser):
         if attrs.get('srcset'):
             self.urls.extend(part.strip().split()[0] for part in attrs['srcset'].split(','))
 
-pages = {path: Page(path.read_text()) for path in ROOT.glob('*.html')}
+# Arquivos do Google com o código de propriedade são respostas de texto.
+# Exija nome e conteúdo correspondentes e mantenha todas as páginas no teste.
+pages = {}
+for path in ROOT.glob('*.html'):
+    text = path.read_text()
+    if (re.fullmatch(r'google[0-9a-f]{16}\.html', path.name)
+            and text.strip() == 'google-site-verification: ' + path.name):
+        continue
+    pages[path] = Page(text)
 errors, references = [], 0
 for path, page in pages.items():
     if len(page.ids) != len(set(page.ids)):

@@ -1,3 +1,7 @@
+## Projeto Piloto 1 · 360 X Sobral–Ceará
+
+[Plano D em Sobral](https://plano-d-comunidade.aldenirmed.chatgpt.site/sobral/) é o ponto de partida do [plano de expansão mundial do Realmetaverso](realmetaverso.html#primeiros-passos). A [oficina Memória do Acaraú](portal-do-acarau.html#oficina) é o primeiro teste proposto. Consulte o [roteiro de avaliação](docs/piloto-1-sobral.md) antes de adaptar o exercício em outra cidade.
+
 ## Edição de desenvolvimento · 23/11/2026
 
 O novo início conecta geopolítica, cenários condicionais e preservação humana. Inclui quatro ilustrações originais widescreen com versões WebP responsivas, explorador de três cenários em três horizontes, seis Frentes de Preservação propostas, aplicação local em Sobral e um checklist pessoal de 20 minutos.

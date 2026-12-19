@@ -98,6 +98,12 @@ document.getElementById('baixar').addEventListener('click', () => {
     for (const campo of totais) linhas.push(campo.labels[0].firstChild.textContent + ' · ' + (valor(campo) || 'pendente'));
     linhas.push(parecer());
   }
+  if (escolha.value === 'piloto') {
+    linhas.push('', 'Projeto Piloto 1 · 360 X Sobral–Ceará · Plano D',
+      'Plano de ação · https://aldenirfilho.github.io/projeto-360x-mundo/realmetaverso.html#primeiros-passos',
+      'Avaliação do piloto · https://plano-d-comunidade.aldenirmed.chatgpt.site/sobral/#ficha',
+      'Leve somente os totais para a avaliação. Preserve a ficha da dupla em local seguro.');
+  }
   const arquivo = new Blob([linhas.join('\n')], {type: 'text/plain;charset=utf-8'});
   const link = document.createElement('a');
   link.href = URL.createObjectURL(arquivo);

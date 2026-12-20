@@ -78,10 +78,10 @@
 
   function openCard() {
     const target = document.getElementById(location.hash.slice(1));
-    if (!target?.matches('.proposta-mapa, .plano-acao')) return;
+    if (!target?.matches('.proposta-mapa, .plano-acao, .plano-rodadas')) return;
     const card = target.closest('.proposta-mapa');
     if (card.hidden) filter.reset();
-    const details = target.matches('.plano-acao') ? target : card.querySelector('details');
+    const details = target.closest('.plano-acao') || card.querySelector('details');
     details.open = true;
     target.scrollIntoView({block: 'start'});
   }

@@ -69,6 +69,8 @@ def validate(data, priority):
                 raise ValueError(f"Revisão repetida ou fora do escopo: {key}.")
             if not item["resultado"].strip() or not item["pendencia"].strip():
                 raise ValueError(f"Revisão incompleta: {key}.")
+            if "proximo_passo" in item and not item["proximo_passo"].strip():
+                raise ValueError(f"Próximo passo vazio: {key}.")
             sources(item["fontes"])
             seen.add(key)
 
@@ -97,10 +99,16 @@ def timeline(reviews):
         return '<p class="rotulo">Ponto de partida: confira a ação pública relacionada acima. O aceite formal deste plano segue por verificar.</p>'
     entries = []
     for when, item in sorted(reviews, key=lambda pair: pair[0], reverse=True):
+        next_step = item.get("proximo_passo")
+        next_row = f"<dt>Próximo passo</dt><dd>{escape(next_step)}</dd>" if next_step else ""
         entries.append(f'''<li>
         <p><strong>Conferência de <time datetime="{when}">{data_pt(when)}</time></strong></p>
-        <p>{escape(item['resultado'])}</p>
-        <p><strong>Próxima evidência.</strong> {escape(item['pendencia'])}</p>
+        <dl>
+          <dt>O que avançou</dt><dd>{escape(item['resultado'])}</dd>
+          <dt>O que falta confirmar</dt><dd>{escape(item['pendencia'])}</dd>
+          {next_row}
+        </dl>
+        <p><strong>Fontes da rodada</strong></p>
         {sources(item['fontes'])}
       </li>''')
     return '<ol class="plano-historico">' + "\n".join(entries) + '</ol>'
@@ -117,6 +125,10 @@ def plan_body(p, reviews):
     <summary>Plano de ação · {p['prazo_dias']} dias</summary>
     <div class="plano-detalhes">
       <p class="rotulo">D0 é a data de aceite formal pelo órgão. Os dias indicam o prazo proposto para o piloto.</p>
+      <div class="plano-rodadas" id="rodadas-{p['id']}">
+        <h4>Histórico de acompanhamento</h4>
+        {timeline(reviews)}
+      </div>
       <dl>
         <dt>Coordenação proposta</dt><dd>{escape(p['responsavel'])}</dd>
         <dt>Apoio proposto</dt><dd>{escape(p['apoio'])}</dd>
@@ -129,8 +141,6 @@ def plan_body(p, reviews):
       <p>{escape(p['protecao'])}</p>
       <h4>Fontes do plano</h4>
       {sources(p['fontes'])}
-      <h4>Histórico de acompanhamento</h4>
-      {timeline(reviews)}
       <p class="proposta-links"><a href="#plano-{p['id']}">Link direto para este plano</a></p>
     </div>
   </details>'''
@@ -146,11 +156,22 @@ def render(data):
         for item in review["alteracoes"]:
             reviews[item["id"]].append((review["data"], item))
     newest = max((r["data"] for r in data["rodadas"]), default=data["publicacao"])
+    latest = {item["id"] for r in data["rodadas"] if r["data"] == newest for item in r["alteracoes"]}
+    links = "\n".join(
+        f'<li><a href="#rodadas-{p["id"]}">{escape(p["titulo_acao"])}</a></li>'
+        for p in panel["propostas"] if p["id"] in latest
+    )
+    round_index = (
+        f'<details class="painel-rodada"><summary>Última rodada · {data_pt(newest)} · {len(latest)} planos</summary>'
+        f'<ul>{links}</ul></details>'
+        if links else ""
+    )
     summary = f'''  <aside class="painel-metodo painel-planos" aria-labelledby="titulo-planos-p1">
     <h3 id="titulo-planos-p1">Sete planos de ação prioritários</h3>
     <p>Cada plano apresenta etapas, metas do piloto e a evidência que permite conferir o resultado. As instituições são responsáveis propostas. Os prazos contam do aceite formal de cada órgão.</p>
     <p>Os Agentes da Diarreia conferem as fontes semanalmente. As mudanças documentadas aparecem no histórico do plano correspondente.</p>
     <p class="rotulo">Versão dos planos e evidências · <time datetime="{newest}">{data_pt(newest)}</time></p>
+    {round_index}
     <div class="proposta-links">
       <a href="?prioridade=1#painel-propostas">Ver só os planos P1</a>
       <a href="dados/planos-prioritarios.json" download>Baixar os sete planos e o histórico</a>

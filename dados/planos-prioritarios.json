@@ -405,5 +405,168 @@
       ]
     }
   ],
-  "rodadas": []
+  "rodadas": [
+    {
+      "data": "2026-12-20",
+      "tipo": "linha-de-base",
+      "alteracoes": [
+        {
+          "id": "02-descarga-presidencial",
+          "resultado": "A OMB disponibiliza o inventário de 2025, com 445 usos de IA classificados como de alto impacto em 13/04/2026. A conferência do GAO mantém abertas as recomendações de sistematização de aprendizados para GSA e Veterans Affairs. A cláusula GSAR 552.239-7001, de setembro de 2026, oferece referência para verificar proteção de dados em compras abrangidas de modelos de linguagem.",
+          "pendencia": "As fontes consultadas documentam usos, normas e recomendações. Até 20/12/2026, segue sem confirmação a adesão de três agências civis e a publicação da amostra proposta de 24 contratos com os cinco campos auditáveis.",
+          "proximo_passo": "Conferir se a OMB e três agências civis publicam adesão, protocolo e lista de contratos elegíveis. Cruzar cada identificador de compra com o uso correspondente no inventário e registrar finalidade, critérios de aceitação, avaliação de erros, ressalvas e canal de revisão. A contagem do D+15 depende de aceite formal.",
+          "fontes": [
+            {
+              "nome": "OMB · Inventário federal de usos de IA de 2025",
+              "url": "https://github.com/ombegov/2025-Federal-Agency-AI-Use-Case-Inventory"
+            },
+            {
+              "nome": "GAO · Relatório GAO-26-107859 e estado das recomendações",
+              "url": "https://www.gao.gov/products/gao-26-107859"
+            },
+            {
+              "nome": "GAO · Íntegra da auditoria de aquisições de IA",
+              "url": "https://files.gao.gov/reports/GAO-26-107859/index.html"
+            },
+            {
+              "nome": "GSA · Regulamento de aquisições RGO-2026-01, cláusula 552.239-7001",
+              "url": "https://login.acquisition.gov/sites/default/files/page_file_uploads/RGO-2026-01.pdf#page=135"
+            }
+          ]
+        },
+        {
+          "id": "03-descarga-sem-sinal",
+          "resultado": "A Secretaria de Governo Digital (SGD) publicou orientações de implementação do Decreto 13.201/2026, em vigor desde 10/12/2026. O calendário indica 09/01/2027 para designar os Executivos de Dados, divulgação e comunicação à SGD em até 15 dias da designação e 09/04/2027 para publicar as políticas internas.",
+          "pendencia": "Os marcos normativos estão definidos. Até 20/12/2026, segue sem confirmação a adesão de três órgãos, a seleção das 30 operações e a realização dos 20 testes fictícios de explicação e correção previstos no plano editorial.",
+          "proximo_passo": "Revisar até 09/01/2027 os atos de designação dos Executivos de Dados e, após cada designação, conferir a divulgação no site do órgão e a orientação da SGD. Se houver adesão ao piloto, registrar o D0 e verificar no D+20 a lista das 30 operações, com dez por órgão.",
+          "fontes": [
+            {
+              "nome": "Governo Digital · Calendário e guias do Decreto 13.201/2026",
+              "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/pagina-decreto/"
+            },
+            {
+              "nome": "MGI · Publicação da Política de Governança de Dados",
+              "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-estabelece-politica-de-governanca-de-dados-na-administracao-publica-federal/"
+            },
+            {
+              "nome": "ANPD · Direitos dos titulares de dados",
+              "url": "https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados/direito-dos-titulares"
+            }
+          ]
+        },
+        {
+          "id": "04-privatizacao-da-descarga",
+          "resultado": "O ERAS aprovou o plano tarifário 2027–2031 e sua matriz anual de metas. O anexo fixa, para o fim do ciclo, 75,3% de cobertura de água e 63,9% de esgoto como metas contratuais. O regulador publica séries de reclamações e tarifa social de 2025. A adjudicação da participação estatal na AySA está documentada.",
+          "pendencia": "Até 20/12/2026, segue sem confirmação documental o fechamento da transferência e a linha de base comparável das 27 jurisdições com cobertura, tarifa social, interrupções e reclamações. As metas contratuais se referem ao fim do ciclo.",
+          "proximo_passo": "Conferir com o ERAS a apresentação do Plano Anual de Medição de 2027, previsto antes de 31/12/2026, e a existência de denominadores e séries por jurisdição. No portal oficial argentino e na AySA, acompanhar separadamente os documentos de assinatura, pagamento e transferência.",
+          "fontes": [
+            {
+              "nome": "ERAS · Resolução 30/2026, plano tarifário e matriz de metas",
+              "url": "https://www.argentina.gob.ar/normativa/nacional/norma-429104/texto"
+            },
+            {
+              "nome": "ERAS · Anexo II, matriz anual de metas 2027–2031",
+              "url": "https://www.argentina.gob.ar/sites/default/files/anexo_i_32.pdf"
+            },
+            {
+              "nome": "ERAS · Resolução 45/2026, Plano Anual de Medição",
+              "url": "https://www.argentina.gob.ar/normativa/nacional/norma-432435/texto"
+            },
+            {
+              "nome": "ERAS · Séries de reclamações e tarifa social",
+              "url": "https://www.argentina.gob.ar/eras/institucional/informacion-tecnica/estadisticas"
+            },
+            {
+              "nome": "Ministério da Economia · Resolução 1818/2026, adjudicação da AySA",
+              "url": "https://www.argentina.gob.ar/normativa/nacional/norma-431495/texto"
+            }
+          ]
+        },
+        {
+          "id": "12-taxa-de-retorno",
+          "resultado": "Em 18/12/2026, o Diário Oficial publicou a Resolução CD/ANPD 36/2026, que aprova o novo Regimento Interno da Agência. O art. 4º fixa a vigência em 02/01/2027. A ANPD já incluiu os direitos dos titulares e o tratamento de dados pelo poder público entre suas prioridades de fiscalização para 2026–2027.",
+          "pendencia": "O aceite dos cinco serviços e a execução da auditoria continuam sem confirmação pública nas fontes consultadas. Falta a linha de base com pedidos elegíveis, respostas no prazo e correções concluídas, separados por tipo de pedido e canal.",
+          "proximo_passo": "Os órgãos controladores e seus encarregados devem formalizar a adesão. Até D+15 do aceite, publicar os cinco serviços, os pontos focais, os canais digital e assistido e uma matriz do prazo aplicável a cada tipo de pedido. A publicação do termo e da matriz será a evidência para abrir a coleta do piloto.",
+          "fontes": [
+            {
+              "nome": "Diário Oficial da União · Resolução CD/ANPD 36/2026, art. 4º, publicada em 18/12/2026",
+              "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=18%2F12%2F2026&jornal=515&pagina=323#page=1"
+            },
+            {
+              "nome": "ANPD · Mapa de Temas Prioritários para a fiscalização de 2026–2027",
+              "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-mapa-de-temas-prioritarios-para-o-bienio-2026-2027-e-atualiza-agenda-regulatoria-2025-2026"
+            },
+            {
+              "nome": "ANPD · Sistema de Requerimentos para denúncias e petições de titulares",
+              "url": "https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd"
+            }
+          ]
+        },
+        {
+          "id": "13-filtro-da-realidade",
+          "resultado": "A AgID disponibilizou a gravação da formação de 14/12/2026 sobre explicação de decisões apoiadas por IA e controle humano na administração pública. A Determinação 169 e a seção 7.2 das diretrizes já orientam os órgãos a explicitar, nos casos aplicáveis, canais de contestação, prazos de resposta e como pedir revisão humana.",
+          "pendencia": "A formação é um avanço de preparação. O aceite de três serviços e os resultados de testes com avisos acessíveis, identificação da autoridade humana e protocolo de revisão continuam sem confirmação pública nas fontes consultadas.",
+          "proximo_passo": "Com apoio da AgID, os órgãos titulares devem formalizar a adesão. Até D+15 do aceite, reunir os fluxos assinados de três serviços com o ponto de uso de IA, a autoridade humana responsável e os canais de revisão. Esses fluxos permitem preparar o teste com casos fictícios em canais digitais e assistidos.",
+          "fontes": [
+            {
+              "nome": "AgID Academy · Formação de 14/12/2026 e link para a gravação",
+              "url": "https://www.agid.gov.it/en/node/477"
+            },
+            {
+              "nome": "AgID · Determinação 169/2026 e diretrizes de adoção de IA",
+              "url": "https://trasparenza.agid.gov.it/page/103/details/5660/determinazione-del-direttore-generale-n-169-del-9-novembre-2026-adozione-delle-linee-guida-per-ladozione-di-intelligenza-artificiale-nella-pubblica-amministrazione.html"
+            },
+            {
+              "nome": "AgID · Diretrizes de adoção, seção 7.2, canais de contestação e revisão humana",
+              "url": "https://www.agid.gov.it/sites/agid/files/2026-11/Linee_guida_Adozione_IA_nella_PA.pdf#page=71"
+            }
+          ]
+        },
+        {
+          "id": "16-o-trem-do-rolo",
+          "resultado": "O Diário Oficial paulista publicou em 17/12/2026 o extrato do convênio entre SSP-SP e Sabesp, assinado em 15/12. A ANPD registra o processo de fiscalização 00261.000264/2025-59 sobre o tratamento de dados no programa. O art. 10, III, do Decreto 68.828/2024 prevê curadoria humana.",
+          "pendencia": "Até 20/12, seguem sem confirmação pública o aceite do piloto, seu protocolo de revisão humana prévia, o teste de contestação e o relatório independente com os totais de alertas avaliados. O desfecho do processo da ANPD também segue por verificar.",
+          "proximo_passo": "Verificar a atualização pública do processo da ANPD e se a SSP-SP publicou termo de abertura com escopo, equipe de avaliação independente e critérios da amostra. Em caso de aceite formal, conferir o termo no D+15 e a definição do fluxo de contestação com a Ouvidoria.",
+          "fontes": [
+            {
+              "nome": "Diário Oficial de SP · Convênio SSP–Sabesp publicado em 17/12/2026",
+              "url": "https://www.doe.sp.gov.br/executivo/secretaria-da-seguranca-publica/extrato-do-termo-de-convenio-dtp-sgc-ssp-138-2026-companhia-de-saneamento-basico-do-estado-de-sao-paulo-sabesp-2026121613361342365166"
+            },
+            {
+              "nome": "ANPD · Processo de fiscalização do Muralha Paulista",
+              "url": "https://www.gov.br/anpd/pt-br/assuntos/fiscalizacao/saiba-como_fiscalizamos"
+            },
+            {
+              "nome": "Alesp · Decreto estadual 68.828/2024, arts. 10 e 11",
+              "url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2024/decreto-68828-04.09.2024.html"
+            },
+            {
+              "nome": "SSP-SP · Canal geral de reclamações da Ouvidoria da Polícia",
+              "url": "https://www.ssp.sp.gov.br/ouvidoria/servicos/reclamacoes"
+            }
+          ]
+        },
+        {
+          "id": "20-a-mata-no-espelho",
+          "resultado": "Em novembro, a Funai publicou portaria que instituiu novo manual de proteção territorial, com padronização do monitoramento remoto e reconhecimento do protagonismo indígena. Em dezembro, o Ipaam documentou um embargo subsidiado por alerta de satélite. Em iniciativa estadual distinta, a Sema-AM realizou oficina com povos indígenas, quilombolas e outras comunidades tradicionais em 15/12 para o plano de manejo do fogo.",
+          "pendencia": "Até 20/12, segue sem confirmação pública o aceite do piloto federal pelo MMA e pelo Ibama, a adesão comunitária documentada e um protocolo que informe quantos alertas triados foram verificados e em que prazo. A Sema-AM anunciou uma devolutiva da oficina e prevê publicar o plano estadual até março de 2027.",
+          "proximo_passo": "Consultar MMA, Ibama e Funai sobre a publicação do termo de desenho do piloto e, após aceite formal, checar no D+30 a definição de equipe, critérios de prioridade e canais seguros de consulta. Acompanhar separadamente a devolutiva estadual. Registrar apenas dados agregados, preservando pessoas e locais sensíveis.",
+          "fontes": [
+            {
+              "nome": "Funai · Portaria 1.491/2026 e Manual de Proteção Territorial",
+              "url": "https://www.gov.br/funai/pt-br/assuntos/noticias/2026/funai-institui-3a-edicao-do-manual-de-protecao-territorial-para-padronizar-acoes-em-terras-indigenas"
+            },
+            {
+              "nome": "Ipaam · Balanço de fiscalização de 1 a 10/12/2026",
+              "url": "https://www.ipaam.am.gov.br/ipaam-aplica-r-81-milhoes-em-multas-e-embarga-quase-3-mil-hectares-nos-primeiros-dez-dias-de-dezembro/"
+            },
+            {
+              "nome": "Sema-AM · Oficina de 15/12/2026 e calendário do plano estadual de manejo do fogo",
+              "url": "https://www.sema.am.gov.br/comunidades-tradicionais-definem-prioridades-para-o-plano-de-manejo-integrado-do-fogo/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

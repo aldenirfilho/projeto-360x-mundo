@@ -258,7 +258,8 @@
 }
 
 /* Planos P1 e histórico semanal. */
-.plano-acao {
+.plano-acao,
+.plano-rodadas {
   scroll-margin-top: 13rem;
 }
 
@@ -312,8 +313,39 @@
   margin-top: .18rem;
 }
 
+.plano-rodadas {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: .7rem;
+  margin: .85rem 0;
+}
+
+.plano-rodadas h4 {
+  margin-top: .2rem;
+}
+
+.plano-rodadas dd {
+  margin-bottom: .55rem;
+}
+
+.painel-rodada {
+  margin: .65rem 0 .25rem;
+}
+
+.painel-rodada ul {
+  padding-inline-start: 1.2rem;
+}
+
+.painel-rodada a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
 @media (max-width: 760px) {
-  .plano-acao {
+  .plano-acao,
+  .plano-rodadas {
     scroll-margin-top: 8.5rem;
   }
 }

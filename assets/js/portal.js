@@ -139,3 +139,27 @@ window.addEventListener('beforeprint', () => {
 });
 window.addEventListener('afterprint', limparImpressao);
 document.getElementById('imprimir').addEventListener('click', () => window.print());
+
+
+// O campo representa um dia civil. UTC evita deslocar a data no fuso local.
+const inicioPiloto = document.getElementById('inicio-piloto');
+const prazos = document.getElementById('prazos');
+function calcularPrazos() {
+  if (!inicioPiloto.validity.valid || !inicioPiloto.valueAsDate) {
+    prazos.textContent = 'Escolha uma data válida entre 20/12/2026 e 31/12/2099.';
+    return;
+  }
+  const formato = new Intl.DateTimeFormat('pt-BR', { timeZone: 'UTC' });
+  const marcos = [30, 90, 365].map(dias => {
+    const data = new Date(inicioPiloto.valueAsDate);
+    data.setUTCDate(data.getUTCDate() + dias);
+    return dias + ' dias · ' + formato.format(data);
+  });
+  prazos.textContent = marcos.join('   /   ');
+}
+if (inicioPiloto && prazos) {
+  document.getElementById('simulacao').hidden = false;
+  inicioPiloto.addEventListener('input', calcularPrazos);
+  window.addEventListener('pageshow', calcularPrazos);
+  calcularPrazos();
+}

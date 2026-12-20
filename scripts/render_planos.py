@@ -11,6 +11,12 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "dados" / "planos-prioritarios.json"
 HTML = ROOT / "mapa.html"
+SITUACOES = {
+    "comprovado": "Marco comprovado",
+    "vigencia-confirmada": "Vigência confirmada",
+    "alterado": "Calendário alterado",
+    "evidencia-pendente": "Evidência pendente",
+}
 
 
 def load(path):
@@ -73,6 +79,30 @@ def validate(data, priority):
                 raise ValueError(f"Próximo passo vazio: {key}.")
             sources(item["fontes"])
             seen.add(key)
+    validate_calendar(data, priority)
+
+
+def validate_calendar(data, priority):
+    seen = set()
+    for item in data.get("marcos", []):
+        ident = item["id"]
+        if (not re.fullmatch(r"[a-z0-9-]+", ident) or ident in seen or item["plano"] not in priority
+                or not valid_date(item["checagem"])
+                or not re.fullmatch(r"(?:[01][0-9]|2[0-3]):[0-5][0-9]", item["hora"])):
+            raise ValueError(f"Marco inválido ou duplicado: {ident}.")
+        seen.add(ident)
+        sources(item["fontes"])
+        proof = item.get("verificacao")
+        if proof is not None:
+            if (not valid_date(proof["data"]) or proof["situacao"] not in SITUACOES
+                    or not proof["resultado"].strip() or not proof["proximo_passo"].strip()):
+                raise ValueError(f"Verificação incompleta: {ident}.")
+            sources(proof["fontes"])
+    for agreement in data.get("aceites", []):
+        if (agreement["plano"] not in priority or not valid_date(agreement["data"])
+                or not agreement["escopo"].strip()):
+            raise ValueError("O aceite precisa de plano, D0, escopo e fonte.")
+        sources(agreement["fontes"])
 
 
 def data_pt(iso):
@@ -92,6 +122,55 @@ def block(text, name, content, before):
     if text.count(before) != 1:
         raise ValueError(f"Ponto de inserção ausente ou ambíguo: {before}.")
     return text.replace(before, formatted + before)
+
+
+def calendar(data, proposals):
+    marks = []
+    for item in sorted(data.get("marcos", []), key=lambda m: (m["checagem"], m["hora"])):
+        proof = item.get("verificacao")
+        status = SITUACOES[proof["situacao"]] if proof else "Checagem programada"
+        evidence = ""
+        if proof:
+            day = proof["data"]
+            evidence = f'''<p><strong>Verificação em <time datetime="{day}">{data_pt(day)}</time>.</strong> {escape(proof["resultado"])}</p>
+        <p><strong>Próximo passo.</strong> {escape(proof["proximo_passo"])}</p>
+        {sources(proof["fontes"])}'''
+        ident, plan = item["id"], item["plano"]
+        marks.append(f'''<li><details class="marco-item" id="marco-{ident}">
+      <summary><time datetime="{item['checagem']}T{item['hora']}-03:00">{data_pt(item['checagem'])} · {item['hora']}</time>
+        <span>{escape(item['titulo'])}</span><small>{status}</small></summary>
+      <div class="marco-detalhes">
+        <p><strong>Prazo de referência.</strong> {escape(item['prazo'])}</p>
+        <p><strong>O que conferir.</strong> {escape(item['evidencia'])}</p>
+        {sources(item['fontes'])}
+{evidence}
+        <p><a href="#plano-{plan}">Abrir o plano prioritário</a></p>
+      </div>
+    </details></li>''')
+    conditional = []
+    for plan in data["planos"]:
+        ident = plan["id"]
+        dates = " · ".join(f"D+{step['dia']}" for step in plan["etapas"])
+        agreements = [a for a in data.get("aceites", []) if a["plano"] == ident]
+        adoption = "".join(
+            f"<p>Aceite de {data_pt(a['data'])} · {escape(a['escopo'])}</p>{sources(a['fontes'])}"
+            for a in agreements
+        ) if agreements else "<p>Aceite formal por confirmar.</p>"
+        conditional.append(f'<li><a href="#plano-{ident}">{escape(proposals[ident]["titulo_acao"])}</a><p>{dates}</p>{adoption}</li>')
+    if not marks:
+        return ""
+    return f'''  <div class="painel-calendario" id="calendario-marcos" aria-labelledby="titulo-calendario-marcos">
+    <h3 id="titulo-calendario-marcos">Calendário dos marcos</h3>
+    <p class="rotulo">Os horários são de Fortaleza. Cada alerta abre uma checagem com fonte. A ficha indica o prazo oficial correspondente.</p>
+    <ol class="calendario-marcos">
+      {"".join(marks)}
+    </ol>
+    <details class="marcos-condicionais">
+      <summary>Marcos dos sete pilotos após aceite formal</summary>
+      <p>D0 é a data comprovada de aceite para o escopo da proposta. Enquanto ela estiver em aberto, as etapas conservam os prazos relativos. A revisão semanal procura a evidência que permite datá-las.</p>
+      <ul>{"".join(conditional)}</ul>
+    </details>
+  </div>'''
 
 
 def timeline(reviews):
@@ -148,8 +227,8 @@ def plan_body(p, reviews):
 
 def render(data):
     panel = load(ROOT / "dados" / "painel-propostas.json")
-    priority = {p["id"] for p in panel["propostas"] if p["prioridade"] == 1}
-    validate(data, priority)
+    priority = {p["id"]: p for p in panel["propostas"] if p["prioridade"] == 1}
+    validate(data, set(priority))
     html = HTML.read_text(encoding="utf-8")
     reviews = defaultdict(list)
     for review in data["rodadas"]:
@@ -174,9 +253,11 @@ def render(data):
     {round_index}
     <div class="proposta-links">
       <a href="?prioridade=1#painel-propostas">Ver só os planos P1</a>
+      {'<a href="#calendario-marcos">Calendário dos marcos</a>' if data.get("marcos") else ''}
       <a href="dados/planos-prioritarios.json" download>Baixar os sete planos e o histórico</a>
     </div>
-  </aside>'''
+  </aside>
+{calendar(data, priority)}'''
     html = block(html, "planos-p1", summary, '  <form class="painel-controles"')
     for p in data["planos"]:
         ident = p["id"]

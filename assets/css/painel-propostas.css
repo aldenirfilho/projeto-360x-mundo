@@ -349,3 +349,86 @@
     scroll-margin-top: 8.5rem;
   }
 }
+
+/* Checagens com data oficial e etapas condicionadas ao aceite. */
+.painel-calendario,
+.marco-item {
+  scroll-margin-top: 13rem;
+}
+
+.painel-calendario {
+  padding: .9rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.painel-calendario h3 {
+  margin-bottom: .45rem;
+}
+
+.calendario-marcos {
+  list-style: none;
+  padding: 0;
+}
+
+.marco-item {
+  border-top: 1px solid var(--line);
+}
+
+.marco-item > summary,
+.marcos-condicionais > summary {
+  cursor: pointer;
+  min-height: 44px;
+  padding: .55rem 0;
+  color: var(--accent-ink);
+}
+
+.marco-item > summary time {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.marco-item > summary span {
+  margin-inline-start: .55rem;
+  color: var(--ink);
+}
+
+.marco-item > summary small {
+  color: var(--ink-2);
+  margin-inline-start: .65rem;
+}
+
+.marco-detalhes {
+  padding: .55rem .75rem;
+  overflow-wrap: anywhere;
+  background: var(--surface-2);
+}
+
+.marco-detalhes p + p,
+.marcos-condicionais li + li {
+  margin-top: .55rem;
+}
+
+.marco-detalhes ul,
+.marcos-condicionais ul {
+  padding-inline-start: 1.4em;
+}
+
+.marcos-condicionais {
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 760px) {
+  .painel-calendario,
+  .marco-item {
+    scroll-margin-top: 8.5rem;
+  }
+
+  .marco-item > summary span,
+  .marco-item > summary small {
+    display: block;
+    margin-inline-start: 0;
+  }
+}

@@ -568,5 +568,124 @@
         }
       ]
     }
-  ]
+  ],
+  "marcos": [
+    {
+      "id": "aysa-medicao-2027",
+      "plano": "04-privatizacao-da-descarga",
+      "checagem": "2026-12-31",
+      "hora": "14:00",
+      "titulo": "Plano de Medição 2027 da AySA",
+      "tipo": "apresentacao",
+      "prazo": "O art. 18 prevê a apresentação ao ERAS antes de 31/12/2026. A checagem foi marcada para 31/12.",
+      "evidencia": "Verificar protocolo, recibo ou ato do ERAS que ateste a apresentação e sua data. Conferir eventual alteração formal e separar a apresentação da publicação e do fechamento da transferência.",
+      "fontes": [
+        {
+          "nome": "ERAS · Resolução 45/2026, art. 18",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-432435/texto"
+        }
+      ]
+    },
+    {
+      "id": "anpd-vigencia-regimento",
+      "plano": "12-taxa-de-retorno",
+      "checagem": "2027-01-02",
+      "hora": "14:00",
+      "titulo": "Vigência do novo Regimento da ANPD",
+      "tipo": "vigencia",
+      "prazo": "O art. 4º da Resolução CD/ANPD 36/2026 prevê a entrada em vigor em 02/01/2027.",
+      "evidencia": "Conferir o Diário Oficial e a ANPD em busca de retificação, suspensão ou alteração. A vigência formal e o início da auditoria dos cinco serviços são verificações distintas.",
+      "fontes": [
+        {
+          "nome": "Diário Oficial da União · Resolução CD/ANPD 36/2026, art. 4º",
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=18%2F12%2F2026&jornal=515&pagina=323#page=1"
+        },
+        {
+          "nome": "ANPD · Publicação do novo Regimento",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-atualiza-regimento-interno-com-a-nova-organizacao-e-funcionamento-da-agencia"
+        }
+      ]
+    },
+    {
+      "id": "sgd-executivos-de-dados",
+      "plano": "03-descarga-sem-sinal",
+      "checagem": "2027-01-09",
+      "hora": "14:00",
+      "titulo": "Designação dos Executivos de Dados",
+      "tipo": "designacao",
+      "prazo": "O calendário federal indica 09/01/2027 como prazo de referência para as designações, sujeito a prorrogação pela SGD.",
+      "evidencia": "Procurar atos por órgão e eventual prorrogação ou orientação sobre expediente. Registrar a data de cada ato. A divulgação e a comunicação à SGD têm prazo próprio de 15 dias após a designação.",
+      "fontes": [
+        {
+          "nome": "Governo Digital · Calendário de implementação",
+          "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/pagina-decreto"
+        },
+        {
+          "nome": "Planalto · Decreto 13.201/2026, art. 49",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13201.htm"
+        }
+      ]
+    },
+    {
+      "id": "sgd-comite-central",
+      "plano": "03-descarga-sem-sinal",
+      "checagem": "2027-02-08",
+      "hora": "14:00",
+      "titulo": "Instituição do Comitê Central de Governança de Dados",
+      "tipo": "instituicao",
+      "prazo": "O calendário do Decreto 13.201/2026 aponta 08/02/2027 para a instituição do Comitê Central por ato ministerial.",
+      "evidencia": "Conferir o ato ministerial e sua publicação, data e eventual alteração do calendário. Registrar a instituição do comitê como marco regulatório do mesmo contexto.",
+      "fontes": [
+        {
+          "nome": "Governo Digital · Calendário de implementação",
+          "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/pagina-decreto"
+        },
+        {
+          "nome": "Planalto · Decreto 13.201/2026, art. 49",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13201.htm"
+        }
+      ]
+    },
+    {
+      "id": "sgd-grupos-tecnicos",
+      "plano": "03-descarga-sem-sinal",
+      "checagem": "2027-03-10",
+      "hora": "14:00",
+      "titulo": "Instituição dos grupos técnicos multidisciplinares",
+      "tipo": "instituicao",
+      "prazo": "O calendário do Decreto 13.201/2026 aponta 10/03/2027 para instituir os grupos técnicos multidisciplinares.",
+      "evidencia": "Conferir os atos dos órgãos e entidades aplicáveis e eventual prorrogação. Registrar quais órgãos foram verificados e os resultados documentados na amostra.",
+      "fontes": [
+        {
+          "nome": "Governo Digital · Calendário de implementação",
+          "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/pagina-decreto"
+        },
+        {
+          "nome": "Planalto · Decreto 13.201/2026, art. 49",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13201.htm"
+        }
+      ]
+    },
+    {
+      "id": "sgd-politicas-internas",
+      "plano": "03-descarga-sem-sinal",
+      "checagem": "2027-04-09",
+      "hora": "14:00",
+      "titulo": "Publicação das políticas internas de governança de dados",
+      "tipo": "publicacao",
+      "prazo": "O calendário do Decreto 13.201/2026 aponta 09/04/2027 para a publicação das políticas internas.",
+      "evidencia": "Conferir políticas por órgão, data e endereço de publicação, e eventual prorrogação. Distinguir a política interna do inventário e dos testes de correção propostos no piloto.",
+      "fontes": [
+        {
+          "nome": "Governo Digital · Calendário de implementação",
+          "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/pagina-decreto"
+        },
+        {
+          "nome": "Planalto · Decreto 13.201/2026, art. 49",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13201.htm"
+        }
+      ]
+    }
+  ],
+  "aceites": []
 }

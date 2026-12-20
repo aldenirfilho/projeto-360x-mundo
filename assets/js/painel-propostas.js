@@ -78,6 +78,11 @@
 
   function openCard() {
     const target = document.getElementById(location.hash.slice(1));
+    if (target?.matches('.marco-item')) {
+      target.open = true;
+      target.scrollIntoView({block: 'start'});
+      return;
+    }
     if (!target?.matches('.proposta-mapa, .plano-acao, .plano-rodadas')) return;
     const card = target.closest('.proposta-mapa');
     if (card.hidden) filter.reset();

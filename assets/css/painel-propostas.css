@@ -256,3 +256,64 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Planos P1 e histórico semanal. */
+.plano-acao {
+  scroll-margin-top: 13rem;
+}
+
+.painel-planos h3 {
+  margin: .3rem 0 .45rem;
+  line-height: 1.3;
+}
+
+.painel-planos .proposta-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.proposta-mapa .plano-acao {
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  padding: .55rem .75rem;
+  border-radius: 5px;
+  margin-top: .25rem;
+}
+
+.plano-detalhes h4 {
+  margin: .9rem 0 .4rem;
+  line-height: 1.25;
+}
+
+.plano-detalhes li + li {
+  margin-top: .6rem;
+}
+
+.plano-detalhes .plano-etapas,
+.plano-detalhes .plano-historico {
+  padding: 0;
+  list-style: none;
+}
+
+.plano-etapas li,
+.plano-historico > li {
+  border-left: 2px solid var(--line);
+  padding: .4rem 0 .35rem .7rem;
+}
+
+.plano-dia {
+  color: var(--accent-ink);
+  font: 600 .86rem var(--f-mono);
+}
+
+.plano-etapas p,
+.plano-historico p {
+  margin-top: .18rem;
+}
+
+@media (max-width: 760px) {
+  .plano-acao {
+    scroll-margin-top: 8.5rem;
+  }
+}

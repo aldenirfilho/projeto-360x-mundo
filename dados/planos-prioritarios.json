@@ -1,0 +1,409 @@
+{
+  "publicacao": "2026-12-20",
+  "planos": [
+    {
+      "id": "02-descarga-presidencial",
+      "prazo_dias": 90,
+      "responsavel": "OMB (Escritório de Gestão e Orçamento dos EUA), com execução pelas áreas de contratação e pelos responsáveis por IA das agências civis participantes.",
+      "apoio": "Equipes de compras, ouvidoria, privacidade e direitos civis das agências. O relatório do GAO serve de referência independente para o desenho da auditoria.",
+      "etapas": [
+        {
+          "dia": 15,
+          "acao": "Definir a lista de contratações civis ligadas a usos de IA de alto impacto. Escolher uma amostra inicial de 24 contratos, com oito em cada uma de três agências convidadas.",
+          "evidencia": "Protocolo de seleção, critérios de alto impacto, agências aderentes e lista publicada de itens elegíveis. Registrar eventual redução da amostra com justificativa."
+        },
+        {
+          "dia": 40,
+          "acao": "Vincular cada contrato da amostra à finalidade do uso, aos critérios de aceitação, à avaliação de erros, a eventuais ressalvas e ao canal de revisão.",
+          "evidencia": "Matriz preliminar com o documento que sustenta cada campo, a data da consulta e as lacunas encontradas."
+        },
+        {
+          "dia": 65,
+          "acao": "Fazer uma segunda revisão dos registros e confirmar, por inspeção pública ou ensaio autorizado com casos fictícios, o caminho para pedir revisão quando houver decisão que afete a pessoa.",
+          "evidencia": "Registro agregado de verificação dos canais e lista de divergências encaminhadas para correção."
+        },
+        {
+          "dia": 90,
+          "acao": "Publicar o relatório e um quadro de medidas corretivas para as agências aderentes, com responsável, prazo e próxima conferência.",
+          "evidencia": "Relatório, tabela em formato aberto, denominadores da amostra e quadro de encaminhamentos publicados."
+        }
+      ],
+      "metas": [
+        {
+          "valor": "24 de 24 contratos",
+          "medida": "Contratos da amostra com ficha publicada e cinco campos classificados como verificados, com lacuna ou com restrição de acesso. Se a amostra final for menor, publicar os totais planejado e efetivo."
+        },
+        {
+          "valor": "Pelo menos 20 de 24",
+          "medida": "Contratos da amostra com finalidade, critérios de aceitação, avaliação de erros, situação das ressalvas e canal de revisão aferidos em fonte pública ou em resumo público validado."
+        },
+        {
+          "valor": "100% das lacunas críticas",
+          "medida": "Lacunas críticas da matriz com encaminhamento, responsável indicado e prazo de rechecagem. Publicar o número absoluto de lacunas, inclusive quando for zero."
+        }
+      ],
+      "protecao": "Divulgar resultados agregados e suprimir dados pessoais, segredos comerciais e detalhes operacionais restritos. Preservar uma via humana de atendimento enquanto um canal de revisão inadequado é corrigido.",
+      "fontes": [
+        {
+          "nome": "OMB · Memorandos M-25-21 e M-25-22 sobre uso e aquisição de IA",
+          "url": "https://www.whitehouse.gov/releases/2025/04/white-house-releases-new-policies-on-federal-agency-ai-use-and-procurement/"
+        },
+        {
+          "nome": "GAO · Auditoria de aquisições de IA, relatório GAO-26-107859",
+          "url": "https://www.gao.gov/products/gao-26-107859"
+        }
+      ]
+    },
+    {
+      "id": "03-descarga-sem-sinal",
+      "prazo_dias": 120,
+      "responsavel": "Secretaria de Governo Digital do MGI, com execução pelos órgãos federais aderentes e seus Executivos de Dados.",
+      "apoio": "Encarregados de proteção de dados e ouvidorias dos órgãos, com orientação da ANPD no âmbito de suas competências. O cronograma oficial do Decreto 13.201/2026 tem marcos próprios, incluindo 09/04/2027 para as políticas internas.",
+      "etapas": [
+        {
+          "dia": 20,
+          "acao": "Convidar três órgãos e selecionar 30 operações de compartilhamento recorrente, dez por órgão, com preferência por serviços em que um erro cadastral possa adiar o atendimento.",
+          "evidencia": "Adesão registrada, lista de operações por identificador interno e metodologia de seleção."
+        },
+        {
+          "dia": 55,
+          "acao": "Conferir finalidade, base legal, retenção e unidade responsável. Separar o que pode integrar um índice público do que exige avaliação de sigilo.",
+          "evidencia": "Matriz revisada pelos responsáveis do órgão, com justificativas documentadas e registro de campos pendentes."
+        },
+        {
+          "dia": 90,
+          "acao": "Ensaiar o fluxo de explicação e correção em 20 pedidos fictícios. Cobrir entrada digital e atendimento assistido e conferir o encaminhamento quando houver órgão de origem distinto.",
+          "evidencia": "Relatório do teste com prazo de resposta inicial, destino correto e falhas de acessibilidade e de encaminhamento."
+        },
+        {
+          "dia": 120,
+          "acao": "Publicar a versão do inventário que passou pela revisão e o guia público de contestação. Designar responsáveis e prazos para fechar as lacunas do piloto.",
+          "evidencia": "Índice público datado, guia de acesso, relatório de teste sem registros individuais e plano de correção das falhas."
+        }
+      ],
+      "metas": [
+        {
+          "valor": "30 de 30 operações",
+          "medida": "Operações amostradas com finalidade, base legal, retenção e unidade responsável registradas para a revisão interna. Publicar a quantidade de registros divulgáveis e os motivos de restrição aplicáveis."
+        },
+        {
+          "valor": "Pelo menos 18 de 20 testes",
+          "medida": "Pedidos fictícios encaminhados corretamente e com resposta inicial em até 10 dias úteis. Esse é um alvo do piloto. Os prazos legais e regulamentares seguem seus marcos próprios."
+        },
+        {
+          "valor": "100% das falhas confirmadas",
+          "medida": "Falhas confirmadas de acesso ou encaminhamento com ação corretiva, responsável indicado e prazo de novo teste."
+        }
+      ],
+      "protecao": "Usar dados fictícios nos testes e publicar apenas descrições e totais que não permitam identificar titulares. Manter opção assistida e interromper o teste se houver exposição de dados.",
+      "fontes": [
+        {
+          "nome": "Governo Digital · Aplicação e prazos do Decreto 13.201/2026",
+          "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/pagina-decreto"
+        },
+        {
+          "nome": "ANPD · Direitos dos titulares de dados",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados/direito-dos-titulares"
+        }
+      ]
+    },
+    {
+      "id": "04-privatizacao-da-descarga",
+      "prazo_dias": 90,
+      "responsavel": "ERAS (Ente Regulador de Água e Saneamento da Argentina), com dados operacionais fornecidos pela AySA.",
+      "apoio": "Ministério da Economia argentino, Cidade Autônoma de Buenos Aires e municípios atendidos. A adjudicação consta da Resolução 1818/2026. Assinatura, pagamento e transferência devem ser comprovados separadamente.",
+      "etapas": [
+        {
+          "dia": 20,
+          "acao": "Publicar o dicionário de indicadores e a área de referência. Definir um piloto com seis jurisdições de perfis diferentes e solicitar séries comparáveis de um mesmo período.",
+          "evidencia": "Dicionário, lista de jurisdições, período-base e fonte de cada denominador."
+        },
+        {
+          "dia": 45,
+          "acao": "Testar a combinação de dados de cobertura, tarifa social, interrupções e reclamações nas seis jurisdições. Distinguir área de concessão de área já atendida.",
+          "evidencia": "Planilha de validação, registros de qualidade dos dados e exemplos agregados com metodologia e contagens."
+        },
+        {
+          "dia": 70,
+          "acao": "Estender o levantamento às 27 jurisdições de referência. Pedir validação local dos dados e testar se uma pessoa encontra um canal de reclamação digital ou assistido.",
+          "evidencia": "Registro da devolutiva das jurisdições, das correções aceitas e dos testes dos canais."
+        },
+        {
+          "dia": 90,
+          "acao": "Publicar a linha de base, o calendário trimestral de revisão e as rotas de reclamação. Registrar lacunas e a situação documental da transferência em campo próprio.",
+          "evidencia": "Arquivo aberto por jurisdição, versão de leitura simples, histórico de correções e próxima data de atualização."
+        }
+      ],
+      "metas": [
+        {
+          "valor": "27 de 27 jurisdições",
+          "medida": "Cidade de Buenos Aires e os 26 municípios de referência com linha de base ou lacunas explícitas no arquivo público."
+        },
+        {
+          "valor": "Pelo menos 24 de 27 jurisdições",
+          "medida": "Jurisdições com quatro conjuntos de indicadores comparáveis: cobertura de água e esgoto sobre os domicílios da área de referência, tarifa social sobre contas residenciais ativas, interrupções por mil ligações ativas e mediana do tempo dos casos encerrados com número de reclamações ainda abertas."
+        },
+        {
+          "valor": "Pelo menos 1 atualização por trimestre",
+          "medida": "Atualizações publicadas no calendário após a linha de base, com série comparável, metas contratuais pertinentes e mudanças metodológicas indicadas."
+        }
+      ],
+      "protecao": "Publicar somente dados agregados, preservar canais telefônicos e presenciais e distinguir dado ausente de valor zero. Separar metas contratuais de indicadores observados.",
+      "fontes": [
+        {
+          "nome": "Argentina · Resolução 1818/2026, adjudicação da participação estatal na AySA",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-431495/texto"
+        },
+        {
+          "nome": "ERAS · Competências de regulação e abrangência territorial",
+          "url": "https://www.argentina.gob.ar/eras"
+        },
+        {
+          "nome": "ERAS · Séries de reclamações e tarifa social",
+          "url": "https://www.argentina.gob.ar/eras/institucional/informacion-tecnica/estadisticas"
+        }
+      ]
+    },
+    {
+      "id": "12-taxa-de-retorno",
+      "prazo_dias": 90,
+      "responsavel": "Órgãos controladores dos cinco serviços, por meio das unidades gestoras e dos encarregados de dados designados.",
+      "apoio": "Ouvidorias, controle interno e equipes de acessibilidade dos órgãos. A ANPD participa dentro de suas competências de orientação e fiscalização.",
+      "etapas": [
+        {
+          "dia": 15,
+          "acao": "Confirmar cinco serviços e seus pontos focais. Mapear os canais digital e assistido, os tipos de requerimento e o prazo aplicável a cada tipo, conforme a legislação do órgão e o art. 23, § 3º, da LGPD.",
+          "evidencia": "Termo de adesão com cinco serviços, responsáveis e matriz de prazos validada pela assessoria jurídica."
+        },
+        {
+          "dia": 35,
+          "acao": "Auditar até 50 pedidos protocolados por serviço em uma janela de 60 dias definida antes da coleta. Incluir todos se houver menos de 50. Separar acesso de correção e contar pedidos vencidos ainda sem resposta.",
+          "evidencia": "Linha de base com regra de seleção, total elegível, tamanho da amostra, prazos aplicáveis e resultados por canal."
+        },
+        {
+          "dia": 65,
+          "acao": "Testar acesso e correção pelos canais digitais e assistidos em quatro simulações por serviço. Incluir navegação por teclado e leitor de tela, emitir comprovante e conferir a mudança no cadastro sem usar dados de usuários reais.",
+          "evidencia": "Vinte resultados de teste e registro de correção e reavaliação das falhas encontradas."
+        },
+        {
+          "dia": 90,
+          "acao": "Reaplicar a medição em uma coorte do piloto e publicar os totais, pendências e responsáveis pelas correções. Tratar os atrasos individualmente no serviço e agendar a reavaliação do fluxo.",
+          "evidencia": "Relatório agregado com comparação entre períodos, denominadores separados por direito e canal e plano corretivo datado."
+        }
+      ],
+      "metas": [
+        {
+          "valor": "5 de 5 serviços",
+          "medida": "Serviços com auditoria publicada e prazo, canal, responsáveis e pendências identificados."
+        },
+        {
+          "valor": "100% dos pedidos com prazo vencido no corte",
+          "medida": "Pedidos com resposta substantiva dentro do prazo aplicável divididos por todos os pedidos amostrados cujo prazo já terminou no corte, inclusive os sem resposta. Publicar a taxa observada mesmo abaixo da meta."
+        },
+        {
+          "valor": "90% das correções deferidas em até 10 dias úteis",
+          "medida": "Correções verificadas no cadastro em até 10 dias úteis do deferimento, ou no prazo legal mais curto quando aplicável, divididas por todas as correções deferidas cujo prazo já terminou no corte. Os 10 dias úteis são uma meta operacional do piloto."
+        },
+        {
+          "valor": "20 de 20 simulações",
+          "medida": "Percursos completados com protocolo, retorno verificável e canal assistido funcional, dentre quatro testes em cada um dos cinco serviços."
+        }
+      ],
+      "protecao": "A análise de protocolos fica restrita às equipes autorizadas e usa apenas os campos necessários. Publicar totais agregados e ocultar células que permitam reidentificação. Corrigir barreiras sem interromper o atendimento por canal alternativo. O prazo de 90 dias organiza o piloto e os requerimentos conservam seus prazos próprios.",
+      "fontes": [
+        {
+          "nome": "Câmara dos Deputados · LGPD atualizada, arts. 18, 19 e 23",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html"
+        },
+        {
+          "nome": "ANPD · Canal de denúncia ou petição de titular",
+          "url": "https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd"
+        },
+        {
+          "nome": "Governo Digital · Modelo de Acessibilidade em Governo Eletrônico",
+          "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/ferramentas/ferramentas"
+        }
+      ]
+    },
+    {
+      "id": "13-filtro-da-realidade",
+      "prazo_dias": 90,
+      "responsavel": "Órgãos titulares dos três serviços digitais italianos, com um dirigente do serviço e um ponto focal de transição digital por órgão.",
+      "apoio": "Agência para a Itália Digital (AgID) para orientação técnica, equipes de atendimento, acessibilidade, assessoria jurídica e representantes de usuários.",
+      "etapas": [
+        {
+          "dia": 15,
+          "acao": "Selecionar três serviços em que a IA apoia atos administrativos e delimitar as decisões que entram no piloto. Identificar a autoridade humana que responde pelo ato e o caminho administrativo de revisão em cada serviço.",
+          "evidencia": "Três fluxos assinados identificando pontos de uso de IA, órgão responsável pela decisão e canal de revisão."
+        },
+        {
+          "dia": 35,
+          "acao": "Prototipar um aviso em linguagem clara que informe o uso de IA, a unidade responsável e como solicitar e acompanhar a revisão. Preparar canal assistido e verificar teclado, leitor de tela e celular.",
+          "evidencia": "Três avisos acessíveis, instruções validadas e registro de teste em cada canal."
+        },
+        {
+          "dia": 65,
+          "acao": "Executar 20 sessões de usabilidade por serviço com casos fictícios. Incluir pessoas que usam tecnologias assistivas e o canal assistido. Medir se identificam a unidade e conseguem obter protocolo de revisão.",
+          "evidencia": "Sessenta sessões com resultados por serviço e canal e lista de barreiras a corrigir."
+        },
+        {
+          "dia": 90,
+          "acao": "Corrigir barreiras e repetir os percursos que falharam. Publicar resultados da primeira aplicação e do reteste, indicando o responsável pela próxima revisão.",
+          "evidencia": "Relatório agregado com os dois resultados, limitações da amostra e decisão fundamentada sobre ampliar ou ajustar o piloto."
+        }
+      ],
+      "metas": [
+        {
+          "valor": "3 de 3 serviços",
+          "medida": "Serviços com aviso de uso de IA, unidade humana responsável e pedido de revisão com protocolo nos canais on-line e assistido."
+        },
+        {
+          "valor": "18 de 20 sessões por serviço",
+          "medida": "Sessões em que o participante identifica a unidade e obtém um protocolo de revisão, divididas por todas as 20 realizadas em cada serviço. Contabilizar abandonos e bloqueios entre as falhas."
+        },
+        {
+          "valor": "100% das decisões simuladas",
+          "medida": "Decisões testadas com responsável humano e justificativa rastreáveis divididas pelo total das decisões simuladas."
+        },
+        {
+          "valor": "Zero barreiras críticas em aberto para ampliar o piloto",
+          "medida": "Número de falhas não corrigidas que impeçam encontrar, enviar ou acompanhar o pedido de revisão pelos percursos testados."
+        }
+      ],
+      "protecao": "Usar apenas cenários fictícios e publicar indicadores agregados. Manter os canais administrativos e seus prazos aplicáveis. Qualquer bloqueio crítico ou ausência de responsável humano exige correção e reteste antes de ampliar o piloto.",
+      "fontes": [
+        {
+          "nome": "Gazzetta Ufficiale · Lei italiana nº 132/2025, art. 14",
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2025/09/25/223/sg/pdf#page=7"
+        },
+        {
+          "nome": "AgID · Determinação nº 169 e diretrizes de adoção de IA no setor público",
+          "url": "https://www.agid.gov.it/it/notizie/agid-pubblica-le-linee-guida-ladozione-di-ia-nella-pubblica-amministrazione"
+        },
+        {
+          "nome": "AgID · Diretrizes de acessibilidade digital no setor público",
+          "url": "https://www.agid.gov.it/it/design-servizi/accessibilita/linee-guida-accessibilita-pa.html"
+        }
+      ]
+    },
+    {
+      "id": "16-o-trem-do-rolo",
+      "prazo_dias": 90,
+      "responsavel": "Secretaria da Segurança Pública de São Paulo (SSP-SP), pela gestão do programa e pela correção dos procedimentos.",
+      "apoio": "Ouvidoria da Polícia de São Paulo no acolhimento e acompanhamento das contestações. Controladoria Geral do Estado de São Paulo (CGE-SP) na avaliação independente da equipe operadora, mediante designação formal.",
+      "etapas": [
+        {
+          "dia": 15,
+          "acao": "Definir o recorte em fluxos já existentes, designar responsáveis e separar a equipe de auditoria da equipe operadora. Fixar a regra de revisão humana prévia para decisões que possam afetar pessoas no piloto.",
+          "evidencia": "Termo de abertura com escopo, papéis, critérios da amostra e responsável pela revisão, em versão pública."
+        },
+        {
+          "dia": 30,
+          "acao": "Publicar protocolo resumido de revisão, correção e contestação. Testar o encaminhamento por meios digitais e assistidos da Ouvidoria com 20 casos fictícios, incluindo situações de acessibilidade.",
+          "evidencia": "Protocolo, página do canal e relatório do teste com tentativas, protocolos emitidos, falhas e correções."
+        },
+        {
+          "dia": 60,
+          "acao": "Revisar uma amostra retrospectiva de até 100 alertas do recorte autorizado. Distinguir os confirmados, os incorretos e os inconclusivos. Acompanhar em agregado as decisões do piloto com registro de revisão prévia e o tempo até responder a uma contestação.",
+          "evidencia": "Planilha agregada com períodos, universo, amostra, denominadores e critérios de classificação auditáveis."
+        },
+        {
+          "dia": 90,
+          "acao": "Publicar o relatório de auditoria e o plano corretivo com prazos. Documentar a decisão de manter, ajustar ou suspender a etapa piloto antes de considerar a ampliação do recorte.",
+          "evidencia": "Relatório público, resposta da SSP-SP à auditoria e registro datado da decisão sobre o piloto."
+        }
+      ],
+      "metas": [
+        {
+          "valor": "Até 100 alertas revisados",
+          "medida": "Usar 100 alertas se o recorte alcançar esse número, ou todo o universo elegível se for menor. Divulgar incorretos, confirmados e inconclusivos sobre o total auditado."
+        },
+        {
+          "valor": "100% com revisão prévia",
+          "medida": "Decisões do piloto que afetaram pessoas e tiveram revisão humana prévia documentada sobre o total dessas decisões. Informar se o denominador for zero."
+        },
+        {
+          "valor": "20 de 20 testes com protocolo",
+          "medida": "Casos fictícios acessíveis com protocolo verificável e encaminhamento correto sobre as 20 tentativas. Para as contestações reais, divulgar a mediana de dias até a resposta conclusiva."
+        }
+      ],
+      "protecao": "A auditoria usa registros preexistentes e acesso restrito à equipe autorizada. A versão pública reúne apenas dados agregados, com supressão de grupos pequenos. Diante de decisão relevante sem revisão registrada ou exposição de dados, interromper o recorte piloto, corrigir a falha e documentar a reavaliação. Preservar o canal de contestação.",
+      "fontes": [
+        {
+          "nome": "ALESP · Decreto 68.828/2024, arts. 10 e 11 do Programa Muralha Paulista",
+          "url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2024/decreto-68828-04.09.2024.html"
+        },
+        {
+          "nome": "SSP-SP · Recebimento, encaminhamento e acompanhamento de reclamações pela Ouvidoria da Polícia",
+          "url": "https://www.ssp.sp.gov.br/ouvidoria/servicos/reclamacoes"
+        },
+        {
+          "nome": "ALESP · Lei Complementar 1.419/2024, competências da CGE-SP",
+          "url": "https://www.al.sp.gov.br/repositorio/legislacao/lei.complementar/2024/compilacao-lei.complementar-1419-27.12.2024.html"
+        }
+      ]
+    },
+    {
+      "id": "20-a-mata-no-espelho",
+      "prazo_dias": 180,
+      "responsavel": "Ministério do Meio Ambiente e Mudança do Clima (MMA), pela coordenação no PPCDAm. Ibama, pela verificação na esfera federal e pela devolutiva do piloto.",
+      "apoio": "Inpe no suporte técnico sobre alertas. Funai no apoio à consulta quando houver povos indígenas afetados. Participação voluntária das comunidades por suas instituições representativas e órgãos locais competentes.",
+      "etapas": [
+        {
+          "dia": 30,
+          "acao": "Definir equipe, critérios de prioridade e canais seguros. Abrir diálogo com instâncias representativas sobre até dois recortes interessados. Preparar a consulta livre, prévia e informada quando aplicável, respeitando os tempos e protocolos próprios.",
+          "evidencia": "Termo de desenho do piloto com objetivos, papéis e etapas de consulta. Publicar versão que preserve informações identificáveis."
+        },
+        {
+          "dia": 60,
+          "acao": "Formalizar o protocolo apenas nos recortes que concluírem as etapas de consulta aplicáveis e optarem pela participação. Definir responsáveis por cada confirmação, devolutiva, limite de acesso e regra de suspensão.",
+          "evidencia": "Protocolo público resumido e registro agregado dos recortes que decidiram participar."
+        },
+        {
+          "dia": 120,
+          "acao": "Em recortes participantes, aplicar o protocolo a até 40 alertas prioritários já triados. Registrar as datas de detecção, triagem e verificação, com motivos para casos pendentes ou inconclusivos. Enviar devolutiva às comunidades participantes.",
+          "evidencia": "Quadro interno restrito de acompanhamento e versão agregada com casos elegíveis, triados, verificados e inconclusivos."
+        },
+        {
+          "dia": 180,
+          "acao": "Publicar a avaliação agregada após devolutiva em formato acessível escolhido com as comunidades. Decidir com as instâncias participantes se o piloto será retomado, ajustado ou encerrado.",
+          "evidencia": "Relatório público com método, denominadores e tempos medianos por etapa. Registrar a decisão e os encaminhamentos em versão divulgável."
+        }
+      ],
+      "metas": [
+        {
+          "valor": "100% dos recortes participantes com protocolo",
+          "medida": "Recortes que iniciaram o piloto com acordo documentado sobre papéis, devolutiva e proteção de dados sobre o total dos recortes que iniciaram. Sem adesão suficiente, registrar o piloto como não iniciado."
+        },
+        {
+          "valor": "Ao menos 80% verificados",
+          "medida": "Alertas prioritários com verificação concluída sobre todos os triados incluídos na coorte de até 40. Publicar a mediana de dias entre triagem e verificação e a proporção que continua pendente. Com coorte vazia, registrar “sem base de cálculo”."
+        },
+        {
+          "valor": "Zero divulgações indevidas",
+          "medida": "Incidentes confirmados de exposição de pessoas ou coordenadas sensíveis no conjunto dos produtos públicos do piloto. Divulgar o número de produtos revisados, preservando a confidencialidade dos incidentes."
+        }
+      ],
+      "protecao": "Respeitar a decisão de cada comunidade, inclusive a retirada. Moradores participam do desenho e da devolutiva de forma voluntária. Vistorias cabem às equipes habilitadas. Divulgar apenas agregados que preservem pessoas, fontes e locais sensíveis. Pausar a etapa afetada se surgirem riscos às pessoas ou vazamento de dados.",
+      "fontes": [
+        {
+          "nome": "Câmara dos Deputados · Decreto 11.367/2023, art. 8º e coordenação do PPCDAm",
+          "url": "https://www2.camara.leg.br/legin/fed/decret/2023/decreto-11367-1-janeiro-2023-793601-publicacaooriginal-166717-pe.html"
+        },
+        {
+          "nome": "Ibama · Regimento interno e competências de monitoramento e fiscalização ambiental",
+          "url": "https://www.gov.br/ibama/pt-br/acesso-a-informacao/institucional/regimento-interno-do-ibama"
+        },
+        {
+          "nome": "Inpe · Prodes e Deter no monitoramento do desmatamento",
+          "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado/"
+        },
+        {
+          "nome": "Funai · Apoio a processos de consulta livre, prévia e informada",
+          "url": "https://www.gov.br/pt-br/servicos/solicitar-apoio-a-processos-de-construcao-de-protocolos-e-outros-instrumentos-de-consulta-livre-previa-e-informada"
+        }
+      ]
+    }
+  ],
+  "rodadas": []
+}

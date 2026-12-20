@@ -69,17 +69,21 @@
     onlySaved.checked = false;
     applyFilters();
   });
-  const forecast = filter.querySelector('#painel-desfecho');
-  const requested = new URLSearchParams(location.search).get('desfecho');
-  if (Array.from(forecast.options).some(option => option.value === requested)) forecast.value = requested;
+  const queryParams = new URLSearchParams(location.search);
+  selectors.forEach(select => {
+    const requested = queryParams.get(select.name);
+    if ([...select.options].some(option => option.value === requested)) select.value = requested;
+  });
   applyFilters();
 
   function openCard() {
-    const card = document.getElementById(location.hash.slice(1));
-    if (!card?.matches('.proposta-mapa')) return;
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target?.matches('.proposta-mapa, .plano-acao')) return;
+    const card = target.closest('.proposta-mapa');
     if (card.hidden) filter.reset();
-    card.querySelector('details').open = true;
-    card.scrollIntoView({block: 'start'});
+    const details = target.matches('.plano-acao') ? target : card.querySelector('details');
+    details.open = true;
+    target.scrollIntoView({block: 'start'});
   }
   window.addEventListener('hashchange', openCard);
   openCard();

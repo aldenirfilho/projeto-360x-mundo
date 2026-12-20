@@ -1,0 +1,188 @@
+"""Validate public P1 action plans and render their blocks in mapa.html."""
+import argparse
+from collections import defaultdict
+from datetime import date
+from html import escape
+import json
+from pathlib import Path
+import re
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parent.parent
+SOURCE = ROOT / "dados" / "planos-prioritarios.json"
+HTML = ROOT / "mapa.html"
+
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def valid_date(value):
+    return date.fromisoformat(value).isoformat() == value
+
+
+def url_is_public(url):
+    split = urlsplit(url)
+    return split.scheme in {"https", "http"} and bool(split.hostname) and split.username is None
+
+
+def sources(items):
+    if not items:
+        raise ValueError("Uma revisão ou plano precisa de fonte pública.")
+    entries = []
+    for item in items:
+        if not item["nome"].strip() or not url_is_public(item["url"]):
+            raise ValueError(f"Fonte inválida: {item!r}")
+        entries.append(f'<li><a href="{escape(item["url"])}">{escape(item["nome"])}</a></li>')
+    return "<ul>" + "\n".join(entries) + "</ul>"
+
+
+def validate(data, priority):
+    plans = data["planos"]
+    if len(plans) != len(priority) or {p["id"] for p in plans} != priority:
+        raise ValueError("Os planos devem corresponder exatamente às sete prioridades publicadas.")
+    if not valid_date(data["publicacao"]):
+        raise ValueError("Data de publicação inválida.")
+    for plan in plans:
+        days = [step["dia"] for step in plan["etapas"]]
+        if (not days or not all(isinstance(d, int) and d > 0 for d in days)
+                or days != sorted(set(days)) or days[-1] != plan["prazo_dias"]):
+            raise ValueError(f"Etapas ou prazo incompatíveis: {plan['id']}.")
+        if not plan["metas"] or not all(m["valor"].strip() and m["medida"].strip() for m in plan["metas"]):
+            raise ValueError(f"Metas incompletas: {plan['id']}.")
+        for field in ("responsavel", "apoio", "protecao"):
+            if not plan[field].strip():
+                raise ValueError(f"Campo ausente: {plan['id']}/{field}.")
+        for step in plan["etapas"]:
+            if not step["acao"].strip() or not step["evidencia"].strip():
+                raise ValueError(f"Etapa incompleta: {plan['id']}.")
+        sources(plan["fontes"])
+    seen = set()
+    for review in data["rodadas"]:
+        if not valid_date(review["data"]) or review["data"] < data["publicacao"]:
+            raise ValueError(f"Data inválida na revisão: {review['data']}.")
+        if not review["alteracoes"]:
+            raise ValueError("Registre somente rodadas com atualização demonstrável.")
+        for item in review["alteracoes"]:
+            key = (review["data"], item["id"])
+            if item["id"] not in priority or key in seen:
+                raise ValueError(f"Revisão repetida ou fora do escopo: {key}.")
+            if not item["resultado"].strip() or not item["pendencia"].strip():
+                raise ValueError(f"Revisão incompleta: {key}.")
+            sources(item["fontes"])
+            seen.add(key)
+
+
+def data_pt(iso):
+    return date.fromisoformat(iso).strftime("%d/%m/%Y")
+
+
+def block(text, name, content, before):
+    start = f"<!-- {name}:inicio -->"
+    end = f"<!-- {name}:fim -->"
+    formatted = f"{start}\n{content.rstrip()}\n{end}\n"
+    if start in text:
+        pattern = re.escape(start) + r".*?" + re.escape(end) + "\n"
+        text, count = re.subn(pattern, lambda _: formatted, text, flags=re.S)
+        if count != 1:
+            raise ValueError(f"Bloco duplicado: {name}.")
+        return text
+    if text.count(before) != 1:
+        raise ValueError(f"Ponto de inserção ausente ou ambíguo: {before}.")
+    return text.replace(before, formatted + before)
+
+
+def timeline(reviews):
+    if not reviews:
+        return '<p class="rotulo">Ponto de partida: confira a ação pública relacionada acima. O aceite formal deste plano segue por verificar.</p>'
+    entries = []
+    for when, item in sorted(reviews, key=lambda pair: pair[0], reverse=True):
+        entries.append(f'''<li>
+        <p><strong>Conferência de <time datetime="{when}">{data_pt(when)}</time></strong></p>
+        <p>{escape(item['resultado'])}</p>
+        <p><strong>Próxima evidência.</strong> {escape(item['pendencia'])}</p>
+        {sources(item['fontes'])}
+      </li>''')
+    return '<ol class="plano-historico">' + "\n".join(entries) + '</ol>'
+
+
+def plan_body(p, reviews):
+    steps = "\n".join(f'''<li>
+      <span class="plano-dia">D+{step['dia']}</span>
+      <p>{escape(step['acao'])}</p>
+      <p class="rotulo"><strong>Evidência esperada.</strong> {escape(step['evidencia'])}</p>
+    </li>''' for step in p["etapas"])
+    goals = "\n".join(f"<li><strong>{escape(goal['valor'])}</strong> · {escape(goal['medida'])}</li>" for goal in p["metas"])
+    return f'''  <details class="plano-acao" id="plano-{p['id']}">
+    <summary>Plano de ação · {p['prazo_dias']} dias</summary>
+    <div class="plano-detalhes">
+      <p class="rotulo">D0 é a data de aceite formal pelo órgão. Os dias indicam o prazo proposto para o piloto.</p>
+      <dl>
+        <dt>Coordenação proposta</dt><dd>{escape(p['responsavel'])}</dd>
+        <dt>Apoio proposto</dt><dd>{escape(p['apoio'])}</dd>
+      </dl>
+      <h4>Etapas e evidências</h4>
+      <ol class="plano-etapas">{steps}</ol>
+      <h4>Metas do piloto</h4>
+      <ul>{goals}</ul>
+      <h4>Proteções durante o teste</h4>
+      <p>{escape(p['protecao'])}</p>
+      <h4>Fontes do plano</h4>
+      {sources(p['fontes'])}
+      <h4>Histórico de acompanhamento</h4>
+      {timeline(reviews)}
+      <p class="proposta-links"><a href="#plano-{p['id']}">Link direto para este plano</a></p>
+    </div>
+  </details>'''
+
+
+def render(data):
+    panel = load(ROOT / "dados" / "painel-propostas.json")
+    priority = {p["id"] for p in panel["propostas"] if p["prioridade"] == 1}
+    validate(data, priority)
+    html = HTML.read_text(encoding="utf-8")
+    reviews = defaultdict(list)
+    for review in data["rodadas"]:
+        for item in review["alteracoes"]:
+            reviews[item["id"]].append((review["data"], item))
+    newest = max((r["data"] for r in data["rodadas"]), default=data["publicacao"])
+    summary = f'''  <aside class="painel-metodo painel-planos" aria-labelledby="titulo-planos-p1">
+    <h3 id="titulo-planos-p1">Sete planos de ação prioritários</h3>
+    <p>Cada plano apresenta etapas, metas do piloto e a evidência que permite conferir o resultado. As instituições são responsáveis propostas. Os prazos contam do aceite formal de cada órgão.</p>
+    <p>Os Agentes da Diarreia conferem as fontes semanalmente. As mudanças documentadas aparecem no histórico do plano correspondente.</p>
+    <p class="rotulo">Versão dos planos e evidências · <time datetime="{newest}">{data_pt(newest)}</time></p>
+    <div class="proposta-links">
+      <a href="?prioridade=1#painel-propostas">Ver só os planos P1</a>
+      <a href="dados/planos-prioritarios.json" download>Baixar os sete planos e o histórico</a>
+    </div>
+  </aside>'''
+    html = block(html, "planos-p1", summary, '  <form class="painel-controles"')
+    for p in data["planos"]:
+        ident = p["id"]
+        start = html.index(f'<article class="proposta-mapa" id="painel-{ident}"')
+        end = html.index("</article>", start) + len("</article>")
+        body = block(html[start:end], "plano-" + ident, plan_body(p, reviews[ident]),
+                     '  <div class="proposta-links">')
+        html = html[:start] + body + html[end:]
+    return html
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Confere a geração sem escrever arquivos.")
+    options = parser.parse_args()
+    try:
+        html = render(load(SOURCE))
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        parser.exit(1, f"Planos prioritários: {exc}\n")
+    original = HTML.read_text(encoding="utf-8")
+    if options.check:
+        if original != html:
+            parser.exit(1, "O HTML ainda precisa ser atualizado a partir dos dados dos planos.\n")
+    elif original != html:
+        HTML.write_text(html, encoding="utf-8")
+    print("Sete planos conferidos com o painel de propostas.")
+
+
+if __name__ == "__main__":
+    main()

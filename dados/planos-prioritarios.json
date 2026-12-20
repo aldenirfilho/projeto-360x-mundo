@@ -456,9 +456,9 @@
         },
         {
           "id": "04-privatizacao-da-descarga",
-          "resultado": "O ERAS aprovou o plano tarifário 2027–2031 e sua matriz anual de metas. O anexo fixa, para o fim do ciclo, 75,3% de cobertura de água e 63,9% de esgoto como metas contratuais. O regulador publica séries de reclamações e tarifa social de 2025. A adjudicação da participação estatal na AySA está documentada.",
-          "pendencia": "Até 20/12/2026, segue sem confirmação documental o fechamento da transferência e a linha de base comparável das 27 jurisdições com cobertura, tarifa social, interrupções e reclamações. As metas contratuais se referem ao fim do ciclo.",
-          "proximo_passo": "Conferir com o ERAS a apresentação do Plano Anual de Medição de 2027, previsto antes de 31/12/2026, e a existência de denominadores e séries por jurisdição. No portal oficial argentino e na AySA, acompanhar separadamente os documentos de assinatura, pagamento e transferência.",
+          "resultado": "O ERAS aprovou o plano tarifário 2027–2031 e sua matriz anual de metas. O anexo fixa, para o fim do ciclo, 75,3% de cobertura de água e 63,9% de esgoto como metas contratuais. O regulador publica séries de reclamações e tarifa social de 2025. A adjudicação da participação estatal na AySA está documentada. A pauta pública do Diretório do ERAS para 29/12/2026 registra, no item 4, o pedido da AySA de prorrogação dos artigos 10 e 18 da Resolução 45/2026. O protocolo do plano de 2027 e a decisão sobre o pedido seguem sem comprovação nas fontes públicas consultadas em 20/12.",
+          "pendencia": "Até 20/12/2026, segue sem confirmação documental o fechamento da transferência e a linha de base comparável das 27 jurisdições com cobertura, tarifa social, interrupções e reclamações. As metas contratuais se referem ao fim do ciclo. A decisão sobre a prorrogação do art. 18 e a data do protocolo do plano seguem por confirmar.",
+          "proximo_passo": "Conferir diariamente as decisões e atas do ERAS, inclusive após a reunião de 29/12, e procurar protocolo datado da proposta. Enquanto não houver decisão publicada que altere o art. 18, o prazo de referência segue sendo antes de 31/12/2026. Manter em separado a verificação do fechamento da transferência e das séries por jurisdição.",
           "fontes": [
             {
               "nome": "ERAS · Resolução 30/2026, plano tarifário e matriz de metas",
@@ -479,6 +479,18 @@
             {
               "nome": "Ministério da Economia · Resolução 1818/2026, adjudicação da AySA",
               "url": "https://www.argentina.gob.ar/normativa/nacional/norma-431495/texto"
+            },
+            {
+              "nome": "ERAS · Convocação da reunião de 29/12/2026",
+              "url": "https://www.argentina.gob.ar/eras/institucional/directorio/reuniones"
+            },
+            {
+              "nome": "ERAS · Pauta IF-2026-00028261, item 4",
+              "url": "https://www.argentina.gob.ar/sites/default/files/if-2026-00028261-eras-eras.pdf#page=1"
+            },
+            {
+              "nome": "ERAS · Atas do Diretório",
+              "url": "https://www.argentina.gob.ar/eras/institucional/directorio/actas"
             }
           ]
         },
@@ -584,7 +596,31 @@
           "nome": "ERAS · Resolução 45/2026, art. 18",
           "url": "https://www.argentina.gob.ar/normativa/nacional/norma-432435/texto"
         }
-      ]
+      ],
+      "verificacao": {
+        "data": "2026-12-20",
+        "situacao": "evidencia-pendente",
+        "resultado": "A pauta pública do Diretório do ERAS para 29/12/2026 registra, no item 4, o pedido da AySA de prorrogação dos artigos 10 e 18 da Resolução 45/2026. O protocolo do plano de 2027 e a decisão sobre o pedido seguem sem comprovação nas fontes públicas consultadas em 20/12.",
+        "proximo_passo": "Conferir diariamente as decisões e atas do ERAS, inclusive após a reunião de 29/12, e procurar protocolo datado da proposta. Enquanto não houver decisão publicada que altere o art. 18, o prazo de referência segue sendo antes de 31/12/2026.",
+        "fontes": [
+          {
+            "nome": "ERAS · Resolução 45/2026, art. 18",
+            "url": "https://www.argentina.gob.ar/normativa/nacional/norma-432435/texto"
+          },
+          {
+            "nome": "ERAS · Convocação da reunião de 29/12/2026",
+            "url": "https://www.argentina.gob.ar/eras/institucional/directorio/reuniones"
+          },
+          {
+            "nome": "ERAS · Pauta IF-2026-00028261, item 4",
+            "url": "https://www.argentina.gob.ar/sites/default/files/if-2026-00028261-eras-eras.pdf#page=1"
+          },
+          {
+            "nome": "ERAS · Atas do Diretório",
+            "url": "https://www.argentina.gob.ar/eras/institucional/directorio/actas"
+          }
+        ]
+      }
     },
     {
       "id": "anpd-vigencia-regimento",

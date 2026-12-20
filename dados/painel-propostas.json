@@ -1,0 +1,735 @@
+{
+  "revisao": "2026-12-20",
+  "propostas": [
+    {
+      "id": "02-descarga-presidencial",
+      "pessoa": "Donald Trump",
+      "titulo": "A descarga presidencial",
+      "desfecho": "d1",
+      "fichas": [
+        7,
+        73
+      ],
+      "proposta": "Em 90 dias, publicar uma amostra auditável das contratações federais de IA de alto impacto, com finalidade, critérios de aceitação, avaliação de erro, exceções e procedimento de recurso.",
+      "responsavel": "Escritório de Gestão e Orçamento dos EUA (OMB) e agências federais contratantes.",
+      "indicador": "Percentual dos sistemas amostrados com avaliação, exceções justificadas e canal de recurso publicados.",
+      "estado": "entrega",
+      "resultado": "O inventário federal da OMB para 2025 registrava, em 13/04/2026, 445 usos de IA classificados como de alto impacto. Na mesma data, o GAO publicou uma auditoria com amostra de 13 aquisições de IA.",
+      "pendencia": "Vincular uma amostra de contratações de alto impacto à finalidade, aos critérios de aceitação, às avaliações de erro, às exceções e ao canal de recurso. A contagem do inventário é de usos, em diferentes estágios.",
+      "fontes": [
+        {
+          "nome": "OMB — inventário federal de usos de IA de 2025",
+          "url": "https://github.com/ombegov/2025-Federal-Agency-AI-Use-Case-Inventory"
+        },
+        {
+          "nome": "GAO — auditoria de aquisições federais de IA",
+          "url": "https://files.gao.gov/reports/GAO-26-107859/index.html"
+        }
+      ],
+      "numero": 2,
+      "prioridade": 1,
+      "titulo_acao": "Auditar compras de IA de alto impacto",
+      "motivo": "Decisões que afetam direitos precisam de critérios de aceitação e recurso.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-02-descarga-presidencial"
+    },
+    {
+      "id": "03-descarga-sem-sinal",
+      "pessoa": "Jair Bolsonaro",
+      "titulo": "Descarga sem sinal",
+      "desfecho": "d2",
+      "fichas": [
+        26,
+        83
+      ],
+      "proposta": "Em 120 dias, publicar inventário por finalidade dos principais compartilhamentos e testar um canal para a pessoa pedir explicação e corrigir seu cadastro, sem divulgar registros individuais.",
+      "responsavel": "Secretaria de Governo Digital e responsáveis pelo tratamento de dados de cada órgão, com revisão da ANPD no âmbito de suas competências.",
+      "indicador": "Compartilhamentos inventariados com finalidade, base legal, retenção e responsável explícitos sobre o total da amostra, além do tempo de resposta a contestações.",
+      "estado": "em-curso",
+      "resultado": "Em 10/12/2026, o Decreto 13.201/2026 entrou em vigor e substituiu o decreto de 2019. A orientação do MGI fixa 09/04/2027 para a publicação das políticas internas de governança, com cronograma próprio para as normas de compartilhamento e catalogação.",
+      "pendencia": "Conferir políticas e catálogos efetivamente publicados e testar o canal de explicação e correção. Para cada compartilhamento amostrado, identificar finalidade, base legal, prazo de retenção e responsável.",
+      "fontes": [
+        {
+          "nome": "Governo Digital · Prazos do Decreto 13.201/2026",
+          "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/pagina-decreto"
+        }
+      ],
+      "numero": 3,
+      "prioridade": 1,
+      "titulo_acao": "Dar acesso à explicação e à correção de dados",
+      "motivo": "Um erro cadastral pode bloquear atendimentos em vários órgãos.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-03-descarga-sem-sinal"
+    },
+    {
+      "id": "04-privatizacao-da-descarga",
+      "pessoa": "Javier Milei",
+      "titulo": "A privatização da descarga",
+      "desfecho": "d6",
+      "fichas": [
+        33,
+        82
+      ],
+      "proposta": "Em 90 dias, divulgar uma linha de base por município de cobertura, tarifa social e interrupções. Atualizar os dados trimestralmente com as metas de expansão e o canal para reclamações.",
+      "responsavel": "Ente Regulador de Água e Saneamento (ERAS) e Ministério da Economia da Argentina.",
+      "indicador": "Percentual de domicílios conectados a água e esgoto por município e tempo mediano de solução das reclamações.",
+      "estado": "em-curso",
+      "resultado": "A Resolução 1818/2026, publicada em 22/10/2026, adjudicou a licitação da participação estatal de 90% na AySA ao consórcio liderado pela Rowing por US$ 340,2 milhões. O ERAS disponibiliza estatísticas de reclamações e tarifa social de 2025.",
+      "pendencia": "Conferir o fechamento da transferência em fonte oficial e reunir uma linha de base municipal com cobertura, tarifa social e interrupções, acompanhada trimestralmente com metas e prazos de atendimento.",
+      "fontes": [
+        {
+          "nome": "Ministério da Economia da Argentina — Resolução 1818/2026",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-431495/texto"
+        },
+        {
+          "nome": "ERAS — estatísticas de reclamações e tarifa social",
+          "url": "https://www.argentina.gob.ar/eras/institucional/informacion-tecnica/estadisticas"
+        }
+      ],
+      "numero": 4,
+      "prioridade": 1,
+      "titulo_acao": "Publicar a linha de base de água e esgoto",
+      "motivo": "Cobertura, tarifa social e interrupções afetam serviços essenciais.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-04-privatizacao-da-descarga"
+    },
+    {
+      "id": "12-taxa-de-retorno",
+      "pessoa": "Michel Temer",
+      "titulo": "A taxa de retorno",
+      "desfecho": "d5",
+      "fichas": [
+        41,
+        83
+      ],
+      "proposta": "Em 90 dias, auditar o atendimento a pedidos de acesso e correção de dados em cinco serviços digitais e publicar resultados agregados acompanhados de plano corretivo.",
+      "responsavel": "Encarregados de dados dos órgãos escolhidos, com ouvidorias e supervisão da ANPD no âmbito de suas competências.",
+      "indicador": "Pedidos respondidos no prazo sobre o total e pedidos de correção efetivamente resolvidos, por canal de atendimento.",
+      "estado": "entrega",
+      "resultado": "A ANPD passou a receber denúncias e petições pelo Sistema de Requerimentos em janeiro de 2025. O balanço registrou 3.467 petições de titular entre janeiro e agosto de 2026, somadas as oito linhas da tabela mensal.",
+      "pendencia": "Realizar a auditoria nos cinco serviços destacados na proposta, com dados agregados sobre resposta no prazo, correções concluídas e diferenças por canal. A série publicada contabiliza as petições recebidas pela ANPD.",
+      "fontes": [
+        {
+          "nome": "ANPD · Canal de petições de titular",
+          "url": "https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd"
+        },
+        {
+          "nome": "ANPD · Balanço de seis anos, tabela da página 32",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/balanco-anpd-6-anos.pdf/%40%40display-file/file#page=32"
+        }
+      ],
+      "numero": 12,
+      "prioridade": 1,
+      "titulo_acao": "Auditar pedidos de correção de dados",
+      "motivo": "Pedidos vencidos podem prolongar problemas cadastrais.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-12-taxa-de-retorno"
+    },
+    {
+      "id": "13-filtro-da-realidade",
+      "pessoa": "Giorgia Meloni",
+      "titulo": "O filtro da realidade",
+      "desfecho": "d5",
+      "fichas": [
+        41,
+        83
+      ],
+      "proposta": "Em 90 dias, testar em três serviços digitais um aviso de uso de IA que identifique a autoridade responsável pela decisão e um procedimento acessível para pedir revisão.",
+      "responsavel": "Agência para a Itália Digital (AgID) e órgãos titulares dos serviços.",
+      "indicador": "Percentual das decisões amostradas em que a pessoa consegue identificar a autoridade e fazer um pedido de revisão acompanhado.",
+      "estado": "entrega",
+      "resultado": "A Agência para a Itália Digital publicou em 09/11/2026, pela Determinação 169, as diretrizes finais de adoção de IA na administração pública. O documento dá orientação operacional e inclui registros de reclamações entre os exemplos de documentação.",
+      "pendencia": "Verificar o teste em três serviços digitais, com aviso de uso de IA, identificação da autoridade responsável e pedido de revisão acessível. O produto documentado é a diretriz publicada.",
+      "fontes": [
+        {
+          "nome": "AgID — publicação das diretrizes finais em 09/11/2026",
+          "url": "https://www.agid.gov.it/it/notizie/agid-pubblica-le-linee-guida-ladozione-di-ia-nella-pubblica-amministrazione"
+        },
+        {
+          "nome": "AgID — Diretrizes de adoção de IA na administração pública, documentação operacional",
+          "url": "https://www.agid.gov.it/sites/agid/files/2026-11/Linee_guida_Adozione_IA_nella_PA.pdf#page=55"
+        }
+      ],
+      "numero": 13,
+      "prioridade": 1,
+      "titulo_acao": "Garantir revisão humana acessível",
+      "motivo": "Uma pessoa afetada precisa encontrar quem responde pela decisão.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-13-filtro-da-realidade"
+    },
+    {
+      "id": "16-o-trem-do-rolo",
+      "pessoa": "Tarcísio de Freitas",
+      "titulo": "O trem do rolo",
+      "desfecho": "d5",
+      "fichas": [
+        36,
+        83
+      ],
+      "proposta": "Em 90 dias, publicar o protocolo de validação humana de alertas, testar canal de contestação e fazer auditoria independente com dados agregados antes de ampliar novas funções.",
+      "responsavel": "Secretaria da Segurança Pública de São Paulo e órgãos de controle, observadas as competências de cada instituição.",
+      "indicador": "Alertas incorretos sobre o total auditado, revisão humana antes de ações que afetem pessoas e tempo de correção após contestação.",
+      "estado": "em-curso",
+      "resultado": "A Secretaria da Segurança Pública de São Paulo e a Sabesp assinaram em 15/12/2026 um convênio de cooperação no Programa Muralha Paulista. O extrato que documenta a assinatura foi publicado em 17/12.",
+      "pendencia": "Verificar a publicação do protocolo de revisão humana, o funcionamento do canal de contestação e uma auditoria independente de alertas, inclusive falsos positivos e tempo de correção.",
+      "fontes": [
+        {
+          "nome": "Diário Oficial de SP · Convênio 138/2026 entre SSP e Sabesp",
+          "url": "https://www.doe.sp.gov.br/executivo/secretaria-da-seguranca-publica/extrato-do-termo-de-convenio-dtp-sgc-ssp-138-2026-companhia-de-saneamento-basico-do-estado-de-sao-paulo-sabesp-2026121613361342365166"
+        },
+        {
+          "nome": "Alesp · Decreto 68.828/2024 e previsão de curadoria humana",
+          "url": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2024/decreto-68828-04.09.2024.html"
+        }
+      ],
+      "numero": 16,
+      "prioridade": 1,
+      "titulo_acao": "Auditar alertas e abrir contestação",
+      "motivo": "Alertas incorretos podem desencadear ações que afetam pessoas.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-16-o-trem-do-rolo"
+    },
+    {
+      "id": "20-a-mata-no-espelho",
+      "pessoa": "Marina Silva",
+      "titulo": "A mata no espelho",
+      "desfecho": "d5",
+      "fichas": [
+        76,
+        50
+      ],
+      "proposta": "Em seis meses, organizar com comunidades um protocolo de confirmação de alertas ambientais e publicar os tempos entre detecção, triagem e verificação, sem expor pessoas ou coordenadas sensíveis.",
+      "responsavel": "Ministério do Meio Ambiente e Ibama, com apoio técnico do Inpe e pactuação local com comunidades afetadas.",
+      "indicador": "Alertas prioritários verificados sobre o total triado, mediana de dias até verificação e número de divulgações indevidas de informação sensível.",
+      "estado": "entrega",
+      "resultado": "O MMA apresentou em 16/10/2026 as taxas de desmatamento apuradas pelo INPE. O Censipam publica boletins que integram alertas de diferentes sistemas para apoiar a fiscalização, e o SisPPCD oferece uma estrutura de monitoramento do plano.",
+      "pendencia": "Verificar um protocolo pactuado com comunidades e publicar a proporção de alertas prioritários verificados, o tempo de triagem e a proteção de informações sensíveis. O monitoramento satelital mede outra etapa.",
+      "fontes": [
+        {
+          "nome": "MMA e INPE · Divulgação das taxas de desmatamento em 16/10/2026",
+          "url": "https://www.gov.br/mma/pt-br/noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado"
+        },
+        {
+          "nome": "Censipam · Boletins de Desmatamento Integrados",
+          "url": "https://www.gov.br/censipam/pt-br/central-de-conteudos/boletins/bdi_censipam"
+        },
+        {
+          "nome": "MMA · Relatório de dois anos da 5ª fase do PPCDAm, p. 17",
+          "url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/comissao-interministerial-permanente-de-prevencao-e-controle-do-desmatamento-e-queimadas/copy2_of_Relatorio_2_anos_5a_fase_PPCDAm_2025_final.pdf#page=17"
+        }
+      ],
+      "numero": 20,
+      "prioridade": 1,
+      "titulo_acao": "Verificar alertas ambientais com as comunidades",
+      "motivo": "A verificação precisa proteger moradores e informações sensíveis.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-20-a-mata-no-espelho"
+    },
+    {
+      "id": "01-trono-de-papel",
+      "pessoa": "Luiz Inácio Lula da Silva",
+      "titulo": "O trono de papel",
+      "desfecho": "d1",
+      "fichas": [
+        83,
+        20
+      ],
+      "proposta": "Em 90 dias, testar um canal assistido em cinco serviços de alta demanda e acompanhar quem consegue concluir o pedido pela internet, por telefone e presencialmente.",
+      "responsavel": "Ministério da Gestão e da Inovação e cinco órgãos responsáveis pelos serviços, com apoio da rede Gov.br.",
+      "indicador": "Pedidos concluídos sobre os iniciados, por canal, território e condição de acessibilidade, além do tempo mediano até a solução.",
+      "estado": "entrega",
+      "resultado": "O Ministério da Gestão contabilizou 407 unidades do Balcão GOV.BR nas 27 unidades da Federação e mais de 650 mil atendimentos acumulados até novembro de 2026. Em novembro, o TCU relatou que os órgãos ainda avaliavam sem padrão a oferta de canais de atendimento.",
+      "pendencia": "Identificar os cinco serviços do piloto editorial e publicar a proporção de pedidos concluídos sobre os iniciados, por canal, território e condição de acessibilidade. Atendimentos contabilizados e pedidos resolvidos são medidas diferentes.",
+      "fontes": [
+        {
+          "nome": "MGI · Alcance do Balcão GOV.BR até novembro de 2026",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/mgi-avanca-na-construcao-de-governo-digital-que-se-antecipa-as-necessidades-da-populacao"
+        },
+        {
+          "nome": "TCU · Auditoria sobre barreiras de acesso aos serviços digitais",
+          "url": "https://portal.tcu.gov.br/imprensa/noticias/populacao-enfrenta-barreiras-para-acessar-servicos-publicos-digitais"
+        }
+      ],
+      "numero": 1,
+      "prioridade": 2,
+      "titulo_acao": "Testar atendimento assistido",
+      "motivo": "Conferir se pessoas conseguem concluir o mesmo pedido pelo balcão, telefone e internet.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-01-trono-de-papel"
+    },
+    {
+      "id": "05-planilha-de-emergencia",
+      "pessoa": "Fernando Haddad",
+      "titulo": "A planilha de emergência",
+      "desfecho": "d3",
+      "fichas": [
+        7,
+        33
+      ],
+      "proposta": "Em dois trimestres, cruzar orçamento autorizado, pagamentos e entregas físicas de uma amostra de obras federais de saneamento e publicar os gargalos por obra.",
+      "responsavel": "Ministérios da Fazenda e das Cidades, com executores conveniados.",
+      "indicador": "Obras da amostra com etapa e prazo de entrega atualizados sobre o total e ligações domiciliares verificadas sobre as contratadas.",
+      "estado": "entrega",
+      "resultado": "A Casa Civil disponibiliza dados do Novo PAC sobre execução física e financeira, com lista de obras e situação por empreendimento. Informou 41 empreendimentos concluídos em abastecimento de água até o fim do primeiro trimestre de 2026, com cerca de 340 mil famílias beneficiadas.",
+      "pendencia": "Conciliar dotação, pagamento, etapas e ligações comprovadas na mesma amostra de obras de saneamento. Os números publicados para abastecimento e os totais financeiros do programa cobrem recortes diferentes.",
+      "fontes": [
+        {
+          "nome": "Casa Civil · Transparência e dados de execução do Novo PAC",
+          "url": "https://www.gov.br/casacivil/pt-br/novopac/transparencia"
+        },
+        {
+          "nome": "Casa Civil · Resultados em abastecimento de água",
+          "url": "https://www.gov.br/casacivil/pt-br/novopac/agua-para-todos/abastecimento-de-agua"
+        }
+      ],
+      "numero": 5,
+      "prioridade": 2,
+      "titulo_acao": "Conferir entregas de saneamento",
+      "motivo": "Comparar obra paga, etapa concluída e ligação domiciliar entregue.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-05-planilha-de-emergencia"
+    },
+    {
+      "id": "06-coletiva-de-descarga",
+      "pessoa": "Vladimir Putin",
+      "titulo": "A coletiva de descarga",
+      "desfecho": "d4",
+      "fichas": [
+        39,
+        45
+      ],
+      "proposta": "Em 90 dias, publicar um registro dos pilotos civis selecionados em atendimento ao público, com uma amostra de respostas verificadas, procedimento de correção e contato humano.",
+      "responsavel": "Governo da Federação Russa e gestores dos serviços civis que adotarem pilotos.",
+      "indicador": "Percentual dos pilotos amostrados com relatório de erro e tempo mediano para corrigir uma resposta equivocada.",
+      "estado": "entrega",
+      "resultado": "Em 26/02/2026, o Ministério do Desenvolvimento Digital da Rússia informou que o assistente Robot Max oferecia acesso a mais de 30 serviços do portal Gosuslugi pelo chat. Em 30/04, o Ministério do Trabalho propôs ampliar a consulta sobre benefícios sociais.",
+      "pendencia": "Publicar a lista de pilotos civis auditados, amostras de respostas conferidas, canais humanos, procedimentos de correção e prazos. O volume de atendimento divulgado depende de dados informados pelo governo.",
+      "fontes": [
+        {
+          "nome": "Ministério do Desenvolvimento Digital russo — comunicado de 26/02 sobre Robot Max",
+          "url": "https://t.me/mintsifry/2781"
+        },
+        {
+          "nome": "Ministério do Trabalho russo — proposta de consultas sobre benefícios",
+          "url": "https://mintrud.gov.ru/social/service/415"
+        }
+      ],
+      "numero": 6,
+      "prioridade": 2,
+      "titulo_acao": "Testar respostas de IA em serviços civis",
+      "motivo": "Uma amostra com revisão humana permite medir falhas e corrigir respostas.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-06-coletiva-de-descarga"
+    },
+    {
+      "id": "07-diarreia-de-torneiras",
+      "pessoa": "Dilma Rousseff",
+      "titulo": "A nuvem desceu",
+      "desfecho": "d6",
+      "fichas": [
+        24,
+        26
+      ],
+      "proposta": "Durante seis meses, acompanhar reclamações sobre degradação do acesso e medir o desempenho de serviços públicos digitais em redes comunitárias com conexões de baixa capacidade.",
+      "responsavel": "Anatel e órgãos gestores dos serviços, com universidades e redes comunitárias.",
+      "indicador": "Medições com falha de acesso sobre todas as medições válidas, por região e serviço, e proporção das reclamações resolvidas no prazo publicado.",
+      "estado": "entrega",
+      "resultado": "A Anatel registrou 470.875 reclamações de banda larga fixa em 2025, acréscimo de 6,5% sobre 2024. O panorama detalha os assuntos registrados, e a plataforma Anatel Consumidor permite acompanhar reclamações.",
+      "pendencia": "Medir, durante seis meses, as falhas de acesso a serviços públicos em conexões comunitárias de baixa capacidade. O total de reclamações de banda larga agrega cobrança, cancelamento e outros assuntos.",
+      "fontes": [
+        {
+          "nome": "Anatel · Panorama de Reclamações de 2025",
+          "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-registra-aumento-nas-reclamacoes-de-servicos-de-telecomunicacoes-em-2025/panorama_de_reclamacoes_2025.pdf#page=4"
+        },
+        {
+          "nome": "Ministério das Comunicações · Canal Anatel Consumidor",
+          "url": "https://www.gov.br/mcom/pt-br/noticias/2026/setembro/conheca-o-anatel-consumidor-plataforma-para-registrar-reclamacoes-denuncias-e-sugestoes-sobre-servicos-de-telecomunicacoes"
+        }
+      ],
+      "numero": 7,
+      "prioridade": 2,
+      "titulo_acao": "Medir falhas em conexões de baixa capacidade",
+      "motivo": "Quem depende de rede instável precisa entrar na amostra de acesso.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-07-diarreia-de-torneiras"
+    },
+    {
+      "id": "08-enchente-de-decretos",
+      "pessoa": "Emmanuel Macron",
+      "titulo": "Enchente de decretos",
+      "desfecho": "d3",
+      "fichas": [
+        84,
+        73
+      ],
+      "proposta": "Em 120 dias, publicar uma ficha padronizada para cada piloto público francês de IA ligado à cúpula, com uso de energia e água, território afetado, objetivo de serviço e método de medição.",
+      "responsavel": "Governo francês, com o Ministério da Transição Ecológica e operadores participantes.",
+      "indicador": "Percentual dos pilotos inventariados com energia e água medidas, metodologia publicada e série comparável.",
+      "estado": "entrega",
+      "resultado": "A agência ambiental francesa ADEME publicou em 22/07/2026 uma avaliação geral de impactos da IA generativa. O trabalho considera energia e água e recomenda métodos comuns, aproveitando o referencial de IA frugal já publicado pelo ministério e pela AFNOR.",
+      "pendencia": "Publicar fichas por piloto público francês vinculado à cúpula com medições de energia e água, território, objetivo e método. O estudo nacional é um ponto de partida metodológico.",
+      "fontes": [
+        {
+          "nome": "ADEME — avaliação de impactos da IA generativa",
+          "url": "https://www.ademe.fr/presse/communique-national/ia-generative-comment-quantifier-les-impacts/"
+        },
+        {
+          "nome": "Ministério da Transição Ecológica da França — referencial de IA frugal",
+          "url": "https://www.ecologie.gouv.fr/presse/publication-du-referentiel-general-lia-frugale-sattaquer-limpact-environnemental-lia"
+        }
+      ],
+      "numero": 8,
+      "prioridade": 2,
+      "titulo_acao": "Medir água e energia em pilotos de IA",
+      "motivo": "Operadores e comunidades precisam de dados comparáveis sobre consumo.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-08-enchente-de-decretos"
+    },
+    {
+      "id": "10-auditoria-do-ralo",
+      "pessoa": "Keir Starmer",
+      "titulo": "A auditoria do ralo",
+      "desfecho": "d1",
+      "fichas": [
+        7,
+        82
+      ],
+      "proposta": "Nos próximos 90 dias, anexar ao painel do plano avaliações independentes de três serviços ampliados, com comparação entre atendimento com e sem IA, custo integral e erros corrigidos.",
+      "responsavel": "Departamento de Ciência, Inovação e Tecnologia (DSIT), gestores locais e avaliadores independentes.",
+      "indicador": "Percentual das expansões avaliadas com comparação publicada e custo e correções mensuráveis.",
+      "estado": "entrega",
+      "resultado": "Em 28/09/2026, o governo britânico publicou sua avaliação de um piloto do Redbox, realizado de dezembro de 2024 a março de 2025 no departamento de comércio.",
+      "pendencia": "Confirmar a publicação de avaliações independentes para três serviços ampliados, com comparação entre atendimento com e sem IA, custo integral e erros corrigidos. O relatório localizado trata de um piloto e é assinado pelo governo.",
+      "fontes": [
+        {
+          "nome": "GOV.UK — avaliação do piloto Redbox@DBT",
+          "url": "https://www.gov.uk/government/publications/redboxdbt-trial-evaluation-report"
+        },
+        {
+          "nome": "GOV.UK — balanço de um ano do plano de IA",
+          "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-one-year-on/ai-opportunities-action-plan-one-year-on"
+        }
+      ],
+      "numero": 10,
+      "prioridade": 2,
+      "titulo_acao": "Avaliar serviços ampliados com IA",
+      "motivo": "Comparar custo e erros com a rotina sem IA antes de expandir.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-10-auditoria-do-ralo"
+    },
+    {
+      "id": "11-filtro-de-carimbos",
+      "pessoa": "Xi Jinping",
+      "titulo": "O filtro de carimbos",
+      "desfecho": "d5",
+      "fichas": [
+        36,
+        73
+      ],
+      "proposta": "Em 120 dias, divulgar catálogo dos conjuntos de dados de três pilotos civis com critérios públicos para acesso, fundamento de restrições e revisão de decisões, preservando dados pessoais.",
+      "responsavel": "Administração Nacional de Dados da China e órgãos responsáveis pelos pilotos.",
+      "indicador": "Percentual dos conjuntos de dados com classificação e critérios de acesso públicos, com prazo mediano de resposta a pedidos.",
+      "estado": "entrega",
+      "resultado": "A Administração Nacional de Dados da China pôs sua plataforma de catálogos em teste em 29/04/2026 e informou mais de 1.000 conjuntos publicados no lançamento. As diretrizes urbanas de 02/12 definiram novas metas para construção de bases até 2030.",
+      "pendencia": "Selecionar três pilotos civis e verificar, em cada catálogo, critérios públicos de acesso, justificativas para restrições, revisão de decisões e prazo de resposta.",
+      "fontes": [
+        {
+          "nome": "Administração Nacional de Dados da China — lançamento da plataforma de catálogos",
+          "url": "https://www.nda.gov.cn/sjj/zhuanti/ztszzh/0429/20260429223349173144038_pc.html"
+        },
+        {
+          "nome": "Portal oficial chinês — diretrizes sobre IA na governança urbana",
+          "url": "https://english.www.gov.cn/news/202612/02/content_WS6b101562c6d00ca5f9a0ebb7.html"
+        }
+      ],
+      "numero": 11,
+      "prioridade": 2,
+      "titulo_acao": "Publicar critérios de acesso a dados civis",
+      "motivo": "Informar restrições, prazos e meios de pedir revisão.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-11-filtro-de-carimbos"
+    },
+    {
+      "id": "15-rolo-tradutor",
+      "pessoa": "Narendra Modi",
+      "titulo": "O tradutor entupiu",
+      "desfecho": "d6",
+      "fichas": [
+        20,
+        82
+      ],
+      "proposta": "Em 120 dias, publicar o desempenho de um piloto de atendimento digital em quatro línguas, com amostras anonimizadas, avaliação por falantes locais e encaminhamento a atendente quando a resposta falhar.",
+      "responsavel": "Ministério de Eletrônica e Tecnologia da Informação (MeitY) e equipe IndiaAI.",
+      "indicador": "Taxa de acerto em solicitações equivalentes por língua, diferença entre a maior e a menor taxa e percentual de encaminhamentos concluídos.",
+      "estado": "entrega",
+      "resultado": "Em 17/12/2026, o ministério indiano informou integração das tecnologias linguísticas de BHASHINI a 2.353 plataformas do governo. Em dezembro, a equipe também firmou um acordo para explorar novos usos em seguros.",
+      "pendencia": "Obter a avaliação de um piloto de atendimento em quatro línguas, com taxas de acerto, avaliação por falantes locais e registro de encaminhamentos concluídos por um atendente humano.",
+      "fontes": [
+        {
+          "nome": "Ministério de Eletrônica e TI da Índia — panorama de implantação de 17/12",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350783&lang=2&reg=48"
+        },
+        {
+          "nome": "Ministério de Eletrônica e TI da Índia — acordo entre BHASHINI e LIC",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347005&lang=1&reg=3"
+        }
+      ],
+      "numero": 15,
+      "prioridade": 2,
+      "titulo_acao": "Medir a qualidade do atendimento em quatro línguas",
+      "motivo": "A precisão pode variar conforme a língua, o sotaque e o canal de atendimento.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-15-rolo-tradutor"
+    },
+    {
+      "id": "17-tribunal-dos-sosias",
+      "pessoa": "Volodymyr Zelensky",
+      "titulo": "O tribunal dos sósias",
+      "desfecho": "d5",
+      "fichas": [
+        59
+      ],
+      "proposta": "Em 90 dias, experimentar em pronunciamentos civis selecionados um arquivo oficial aberto com vídeo original, transcrição, horário e histórico de correções. Disponibilizar espelhos para acesso em redes lentas.",
+      "responsavel": "Presidência da Ucrânia e equipes civis de comunicação pública.",
+      "indicador": "Percentual de pronunciamentos com fontes acessíveis em até uma hora e tempo mediano para a publicação de correções.",
+      "estado": "entrega",
+      "resultado": "A Presidência da Ucrânia mantém índices oficiais de discursos e vídeos com horários. No caso amostrado de 15/12/2026, o discurso aparece no índice às 20h32 e o vídeo às 20h34, conforme os horários exibidos no portal.",
+      "pendencia": "Conferir em uma série mais ampla a latência desde o pronunciamento e a disponibilidade de transcrição, histórico de correções e versões acessíveis em conexões lentas.",
+      "fontes": [
+        {
+          "nome": "Presidência da Ucrânia — índice oficial de discursos",
+          "url": "https://www.president.gov.ua/en/news/speeches"
+        },
+        {
+          "nome": "Presidência da Ucrânia — índice oficial de vídeos",
+          "url": "https://www.president.gov.ua/en/videos/videos-archive"
+        },
+        {
+          "nome": "Prefeitura de Sievierodonetsk · Republicação do pronunciamento de 15/12/2026",
+          "url": "https://www.sed-rada.gov.ua/news/zavtra-ochikuyemo-na-druhyy-etap-obminu-zvernennya-prezydenta"
+        }
+      ],
+      "numero": 17,
+      "prioridade": 2,
+      "titulo_acao": "Publicar pronunciamentos com correções abertas",
+      "motivo": "Estabelecer uma fonte identificável que também abra em conexões lentas.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-17-tribunal-dos-sosias"
+    },
+    {
+      "id": "18-fantasmas-do-carimbo",
+      "pessoa": "Simone Tebet",
+      "titulo": "Os fantasmas do carimbo",
+      "desfecho": "d2",
+      "fichas": [
+        82,
+        83
+      ],
+      "proposta": "Em 90 dias, publicar devolutiva das prioridades selecionadas, vinculando cada uma à decisão, ao programa de orçamento e à entrega disponível, com opção de consulta presencial e digital.",
+      "responsavel": "Ministério do Planejamento e Orçamento e Secretaria-Geral da Presidência.",
+      "indicador": "Prioridades publicadas com justificativa e situação atual sobre o total selecionado, separando previsão, recurso empenhado e entrega comprovada.",
+      "estado": "entrega",
+      "resultado": "O Brasil Participativo publicou a devolutiva do PPA 2024–2027 com classificação de incorporação das propostas analisadas. Em 30/09/2026, a Presidência encaminhou ao Congresso o relatório anual de monitoramento do ano-base 2025, com volumes sobre prioridades, entregas e execução financeira.",
+      "pendencia": "Testar a rastreabilidade de uma amostra das prioridades da sociedade, ligando decisão, orçamento, empenho e entrega comprovada. Conferir também a disponibilidade de consulta assistida.",
+      "fontes": [
+        {
+          "nome": "Brasil Participativo · Devolutiva com classificação das propostas",
+          "url": "https://brasilparticipativo.presidencia.gov.br/processes/programas/f/81/"
+        },
+        {
+          "nome": "Congresso · Mensagem 796/2026 e Relatório do PPA, ano-base 2025",
+          "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/f605b6f8-56ba-4707-b8f1-7c44456b034f?disposition=inline&ts=1797602081209#page=1"
+        }
+      ],
+      "numero": 18,
+      "prioridade": 2,
+      "titulo_acao": "Ligar prioridades do PPA às entregas",
+      "motivo": "Quem participou precisa acompanhar o percurso de uma contribuição.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-18-fantasmas-do-carimbo"
+    },
+    {
+      "id": "19-corredor-de-espelhos",
+      "pessoa": "Ursula von der Leyen",
+      "titulo": "O corredor de espelhos",
+      "desfecho": "d5",
+      "fichas": [
+        36,
+        73
+      ],
+      "proposta": "Em 120 dias, publicar resultados de um teste multilíngue de rótulos de conteúdo sintético em serviços e plataformas que aceitarem participar, incluindo compreensão dos usuários e impacto sobre sátiras claramente identificadas.",
+      "responsavel": "Gabinete Europeu da IA, autoridades nacionais competentes e participantes voluntários.",
+      "indicador": "Percentual de participantes que identifica corretamente conteúdo sintético e taxa de confusão entre obra satírica e material apresentado como autêntico, por língua.",
+      "estado": "entrega",
+      "resultado": "A Comissão Europeia disponibilizou ícones de rotulagem de conteúdo gerado por IA. Na página atualizada em 25/11/2026, informou que testes com usuários ajudaram a definir o desenho e que o desempenho melhorou com texto ao lado do ícone.",
+      "pendencia": "Obter taxas por língua e testes em serviços e plataformas, incluindo a frequência com que participantes confundem sátira rotulada com conteúdo apresentado como autêntico.",
+      "fontes": [
+        {
+          "nome": "Comissão Europeia — ícones de rotulagem e testes com usuários",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content"
+        },
+        {
+          "nome": "Comissão Europeia — Código de Prática sobre transparência",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+        }
+      ],
+      "numero": 19,
+      "prioridade": 2,
+      "titulo_acao": "Testar rótulos de conteúdo sintético",
+      "motivo": "Medir se as pessoas entendem o aviso em línguas diferentes.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-19-corredor-de-espelhos"
+    },
+    {
+      "id": "09-microfone-no-ralo",
+      "pessoa": "Ciro Gomes",
+      "titulo": "O ralo pediu a palavra",
+      "desfecho": "d6",
+      "fichas": [
+        5,
+        36
+      ],
+      "proposta": "Em 90 dias, testar conectividade comunitária combinada com formação básica e atendimento assistido em três bairros, com adesão voluntária e sem retenção do histórico de navegação.",
+      "responsavel": "Secretarias municipais de educação e inclusão digital, com associações locais e apoio técnico do Ministério das Comunicações.",
+      "indicador": "Conexões funcionais nos horários de atendimento e participantes que concluem tarefas essenciais em avaliação voluntária, comparados com a linha de base.",
+      "estado": "sem-confirmacao",
+      "resultado": "A execução da proposta de campanha Internet do Povo segue sem confirmação nas fontes consultadas. Em iniciativas federais distintas, o Ministério das Comunicações informou 23,8 mil pontos do Wi-Fi Brasil e 100 mil formações acumuladas no Computadores para Inclusão, em dezembro de 2026.",
+      "pendencia": "Verificar um piloto que reúna conectividade, formação e atendimento assistido nos mesmos três bairros. Acompanhar a estabilidade da conexão e a capacidade de completar tarefas essenciais em relação à linha de base.",
+      "fontes": [
+        {
+          "nome": "TSE · Propostas de governo das candidaturas de 2022",
+          "url": "https://dadosabertos.tse.jus.br/dataset/candidatos-2022/resource/4280f82b-20a9-46dd-99d9-02b621425f26"
+        },
+        {
+          "nome": "Ministério das Comunicações · Balanço do Wi-Fi Brasil, 16/12/2026",
+          "url": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/wi-fi-brasil-chega-a-2-845-municipios-e-transforma-atendimento-em-comunidades-remotas"
+        },
+        {
+          "nome": "Ministério das Comunicações · Balanço do Computadores para Inclusão, 15/12/2026",
+          "url": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/computadores-para-inclusao-alcanca-100-mil-formacoes-e-abre-portas-para-o-mercado-de-trabalho-em-todo-o-brasil"
+        }
+      ],
+      "numero": 9,
+      "prioridade": 3,
+      "titulo_acao": "Testar conectividade comunitária",
+      "motivo": "O ponto de partida é uma proposta eleitoral. A execução dependeria de adesão local.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-09-microfone-no-ralo"
+    },
+    {
+      "id": "14-cano-da-mesa-diretora",
+      "pessoa": "Davi Alcolumbre",
+      "titulo": "O cano da Mesa Diretora",
+      "desfecho": "d5",
+      "fichas": [
+        41,
+        7
+      ],
+      "proposta": "Após a instalação, publicar agenda de 90 dias de escuta sobre IA e proteção de dados, com atas, documentos, posições divergentes e um quadro público de encaminhamentos.",
+      "responsavel": "Mesa do Senado e coordenação da frente após sua instalação.",
+      "indicador": "Reuniões com documentação publicada em até 15 dias sobre o total e contribuições com resposta ou encaminhamento explícito.",
+      "estado": "anuncio",
+      "resultado": "Em 20/12/2026, o Senado ainda listava a Frente Parlamentar Mista de IA como aguardando instalação. O Congresso aprovou em 17/12 a criação da CMCIBER, um colegiado distinto. A Agência Câmara indicou 21/12 como data possível para a votação do PL 2338/2023.",
+      "pendencia": "Conferir a ata de instalação da Frente e, depois, a publicação da agenda de 90 dias, das atas e dos encaminhamentos. Registrar o PL e a CMCIBER em trilhas próprias.",
+      "fontes": [
+        {
+          "nome": "Senado · Estado das frentes parlamentares",
+          "url": "https://www25.senado.leg.br/web/atividade/conselhos/-/conselho/frentes-parlamentares"
+        },
+        {
+          "nome": "Agência Senado · Aprovação da CMCIBER em 17/12/2026",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-tera-comissao-sobre-seguranca-cibernetica-e-inteligencia-artificial"
+        },
+        {
+          "nome": "Agência Câmara · Possível votação do PL 2338/2023",
+          "url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial"
+        }
+      ],
+      "numero": 14,
+      "prioridade": 3,
+      "titulo_acao": "Publicar atas e devolutivas da frente de IA",
+      "motivo": "A agenda depende da instalação da frente parlamentar.",
+      "ficha_url": "https://aldenirfilho.github.io/realmetaverso/paradoxos/diarreia/#proposta-14-cano-da-mesa-diretora"
+    }
+  ],
+  "desfechos": [
+    {
+      "id": "d1",
+      "resumo": "Em novembro de 2026, o AI100 registrou concentração do desenvolvimento de modelos de fronteira nos EUA e na China, com vantagem americana nos proprietários mais potentes e aproximação dos chineses de pesos abertos. Em 10 de dezembro, o MGI apresentou um assistente para consulta de oportunidades e cadastro de MEIs no Contrata+Brasil pelo WhatsApp.",
+      "status": "Panorama de desempenho e serviço apresentado",
+      "limite": "O panorama registra a situação de 2026. Para avaliar a liderança de 2030/2031 e a qualidade do assistente, serão úteis séries comparáveis de desempenho, custo, taxa de conclusão e erros.",
+      "fontes": [
+        {
+          "nome": "Stanford HAI · Panorama do relatório AI100, 10/11/2026",
+          "url": "https://hai.stanford.edu/news/the-world-has-changed-insights-from-the-new-ai100-report"
+        },
+        {
+          "nome": "MGI · Medidas de governo digital, 10/12/2026",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/mgi-apresenta-novas-medidas-que-ampliam-o-alcance-da-estrategia-digital-e-reforcam-a-soberania-nacional"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "resumo": "O Brasil publicou em 10 de dezembro de 2026 sua política federal de governança de dados. O Decreto nº 13.201, datado de 9 de dezembro, prevê regras para compartilhar e fazer circular dados entre sistemas públicos federais.",
+      "status": "Norma publicada",
+      "limite": "A política estabelece regras internas. Para avaliar a previsão de dois sistemas internacionais incompatíveis em 2031, ainda é preciso testar a transferência de dados e serviços entre fornecedores dos dois ecossistemas e registrar perdas e custos.",
+      "fontes": [
+        {
+          "nome": "MGI · Política federal de governança de dados, 10/12/2026",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-estabelece-politica-de-governanca-de-dados-na-administracao-publica-federal/"
+        },
+        {
+          "nome": "Governo Digital · Decreto nº 13.201/2026 e aplicação",
+          "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/pagina-decreto"
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "resumo": "Em 25 de setembro de 2026, a comissão reguladora dos EUA publicou a avaliação ambiental do pedido de retomada da usina civil Crane, antiga Three Mile Island 1. Em dezembro, a operadora divulgou testes simulados previstos e manteve 2027 como expectativa de entrada em serviço.",
+      "status": "Etapas regulatórias e testes previstos",
+      "limite": "O marco que permite avaliar o prazo do Mapa é a primeira entrega de eletricidade à rede, acompanhada da autorização de operação. A avaliação ambiental e o cronograma da operadora registram etapas preparatórias.",
+      "fontes": [
+        {
+          "nome": "Federal Register · Avaliação ambiental da NRC, 25/09/2026",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-25/html/2026-19603.htm"
+        },
+        {
+          "nome": "Constellation · Cronograma e atividades públicas da usina Crane",
+          "url": "https://www.constellationenergy.com/about/locations/crane-clean-energy-center.html"
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "resumo": "Em 15 de dezembro de 2026, a Assembleia Geral da ONU reuniu governos, pesquisadores, empresas e sociedade civil em plenária informal sobre IA responsável. Supervisão humana, testes e registro de incidentes estavam entre os temas propostos.",
+      "status": "Debate internacional realizado",
+      "limite": "A reunião documenta cooperação diplomática sobre governança. A adoção de salvaguardas concretas exige atos públicos próprios; a hipótese de lacuna em acordos até 2036 segue em aberto.",
+      "fontes": [
+        {
+          "nome": "Assembleia Geral da ONU · Sessão informal sobre IA responsável, 15/12/2026",
+          "url": "https://www.un.org/pga/81/meetings-and-events/responsible-ai-15-december-2026/"
+        },
+        {
+          "nome": "UN Web TV · Gravação da plenária, 15/12/2026",
+          "url": "https://webtv.un.org/en/asset/k1y/k1y5ub73s9"
+        }
+      ]
+    },
+    {
+      "id": "d5",
+      "resumo": "Em 18 de dezembro de 2026, a ANPD publicou o novo Regimento Interno, aprovado pela Resolução CD/ANPD nº 36. Ele organiza as atribuições da agência, incluindo as ligadas à proteção de crianças e adolescentes em ambientes digitais.",
+      "status": "Regimento publicado",
+      "limite": "O ato brasileiro documenta uma mudança institucional. Fiscalizações, reclamações resolvidas e regras adotadas em outras jurisdições serão necessárias para avaliar resultados e a previsão de fragmentação internacional.",
+      "fontes": [
+        {
+          "nome": "ANPD · Publicação do Regimento Interno, 18/12/2026",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-atualiza-regimento-interno-com-a-nova-organizacao-e-funcionamento-da-agencia"
+        },
+        {
+          "nome": "DOU · Resolução CD/ANPD nº 36/2026, página 323",
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=18%2F12%2F2026&jornal=515&pagina=323#page=1"
+        }
+      ]
+    },
+    {
+      "id": "d6",
+      "resumo": "No boletim de dezembro, a UIT retomou a estimativa de novembro de que cerca de 2 bilhões de pessoas estavam fora da internet em 2026. Estimou 93% de uso da internet em países de renda alta e 32% nos de renda baixa.",
+      "status": "Estimativa de conectividade publicada",
+      "limite": "Os números medem uso da internet. Para saber se aparelho, dados móveis ou eletricidade serão o principal obstáculo até 2031, é preciso acompanhar essas três barreiras nas mesmas populações.",
+      "fontes": [
+        {
+          "nome": "UIT · Boletim estatístico de dezembro de 2026",
+          "url": "https://www.itu.int/en/ITU-D/Statistics/Pages/StatisticsUpdate/December2026.aspx"
+        },
+        {
+          "nome": "UIT · Facts and Figures 2026, divulgado em 03/11/2026",
+          "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx"
+        }
+      ]
+    }
+  ],
+  "nota": "Andamento da ação pública relacionada. A pendência indica o que falta aferir sobre a proposta editorial."
+}

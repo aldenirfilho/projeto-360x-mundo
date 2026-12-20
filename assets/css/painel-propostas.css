@@ -1,0 +1,258 @@
+/* Propostas dos Agentes da Diarreia. */
+#painel-propostas,
+.proposta-mapa {
+  scroll-margin-top: 13rem;
+}
+
+#painel-propostas [hidden] {
+  display: none !important;
+}
+
+.painel-numeros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr));
+  gap: 1px;
+  margin: 1rem 0 1.3rem;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--line);
+}
+
+.painel-numeros div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column-reverse;
+  padding: .85rem 1rem;
+  background: var(--surface);
+}
+
+.painel-numeros dd {
+  margin: 0;
+  color: var(--accent-ink);
+  font: 700 2rem/1.2 var(--f-display);
+}
+
+.painel-numeros dt,
+.proposta-mapa .rotulo {
+  color: var(--ink-2);
+  font-size: .9rem;
+}
+
+.painel-metodo {
+  margin: 0 0 1.2rem;
+  padding: .65rem .9rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.painel-metodo summary,
+.proposta-mapa summary {
+  cursor: pointer;
+  color: var(--accent-ink);
+  font-weight: 600;
+  padding-block: .35rem;
+}
+
+.painel-metodo p,
+.painel-metodo ul {
+  margin: .55rem 0;
+}
+
+.painel-metodo ul,
+.proposta-mapa ul,
+.painel-atualizacao ul {
+  padding-inline-start: 1.35rem;
+}
+
+.painel-controles {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) repeat(3, minmax(0, 1fr));
+  gap: .8rem;
+  padding: .9rem;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.painel-controles label {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  min-width: 0;
+  font-size: .875rem;
+}
+
+.painel-controles :is(input[type="search"], select, button),
+.proposta-mapa .acompanhar {
+  min-height: 44px;
+  padding: .45em .6em;
+  max-width: 100%;
+  border: 1px solid #536679;
+  border-radius: 5px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.painel-controles button,
+.proposta-mapa .acompanhar {
+  cursor: pointer;
+}
+
+.painel-controles .painel-opcoes {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .65rem 1rem;
+}
+
+.painel-opcoes label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: .5rem;
+  min-height: 44px;
+}
+
+.painel-opcoes input {
+  accent-color: var(--accent);
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.painel-quantos {
+  padding: .6rem 0;
+  color: var(--ink-2);
+  min-height: 2.7rem;
+}
+
+.lista-propostas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: .85rem;
+}
+
+.proposta-mapa {
+  --nivel: var(--muted);
+  display: grid;
+  gap: .7rem;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--nivel);
+  border-radius: 8px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.proposta-mapa[data-prioridade="1"] { --nivel: #ffae88; }
+.proposta-mapa[data-prioridade="2"] { --nivel: #ead18a; }
+
+.proposta-mapa:target {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.proposta-metadados,
+.proposta-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .45rem .8rem;
+}
+
+.proposta-mapa .peso {
+  color: var(--nivel);
+  font-size: .86rem;
+  font-weight: 700;
+}
+
+.proposta-mapa .status-referencia {
+  padding: .18em .42em;
+  border: 1px solid #536679;
+  border-radius: 4px;
+  color: var(--ink-2);
+  font-size: .83rem;
+}
+
+.proposta-mapa[data-estado="entrega"] .status-referencia { color: #97dbad; }
+
+.proposta-mapa h3 {
+  text-wrap: wrap;
+  line-height: 1.25;
+}
+
+.proposta-mapa details {
+  border-top: 1px solid var(--line);
+  padding-top: .45rem;
+}
+
+.proposta-mapa dt {
+  font-weight: 700;
+  margin: .7rem 0 .2rem;
+}
+
+.proposta-mapa dd {
+  margin-inline: 0;
+}
+
+.proposta-mapa .proposta-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.proposta-mapa .acompanhar {
+  justify-self: start;
+}
+
+.proposta-mapa .acompanhar[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.painel-atualizacao p + p {
+  margin-top: .65rem;
+}
+
+@media (max-width: 840px) {
+  .painel-controles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  #painel-propostas,
+  .proposta-mapa {
+    scroll-margin-top: 8.5rem;
+  }
+}
+
+@media (max-width: 660px) {
+  .lista-propostas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .painel-numeros {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .painel-numeros div {
+    padding: .65rem .48rem;
+    overflow-wrap: anywhere;
+  }
+
+  .painel-numeros dt {
+    font-size: .78rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .painel-controles {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

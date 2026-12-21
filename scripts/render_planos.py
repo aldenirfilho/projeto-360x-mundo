@@ -236,12 +236,13 @@ def render(data):
             reviews[item["id"]].append((review["data"], item))
     newest = max((r["data"] for r in data["rodadas"]), default=data["publicacao"])
     latest = {item["id"] for r in data["rodadas"] if r["data"] == newest for item in r["alteracoes"]}
+    round_count = "1 plano" if len(latest) == 1 else f"{len(latest)} planos"
     links = "\n".join(
         f'<li><a href="#rodadas-{p["id"]}">{escape(p["titulo_acao"])}</a></li>'
         for p in panel["propostas"] if p["id"] in latest
     )
     round_index = (
-        f'<details class="painel-rodada"><summary>Última rodada · {data_pt(newest)} · {len(latest)} planos</summary>'
+        f'<details class="painel-rodada"><summary>Última rodada · {data_pt(newest)} · {round_count}</summary>'
         f'<ul>{links}</ul></details>'
         if links else ""
     )

@@ -579,6 +579,43 @@
           ]
         }
       ]
+    },
+    {
+      "data": "2026-12-21",
+      "alteracoes": [
+        {
+          "id": "03-descarga-sem-sinal",
+          "resultado": "O Ministério da Previdência Social designou o Executivo de Dados e instituiu seu escritório pela Portaria MPS 1.173, de 15/12/2026, divulgada no portal oficial em 17/12. O ministério já publica o contato institucional. Na Receita Federal, a Portaria RFB 765, de 26/11/2026, instituiu a política e a estrutura de governança de dados e entrou em vigor com a publicação no Diário Oficial da União em 16/12. O art. 13 prevê a designação do Executivo de Dados. Os arts. 25 a 27 limitam o compartilhamento ao necessário e exigem autorização expressa para o recebedor repassar os dados.",
+          "pendencia": "A consulta de 21/12 confirmou a designação em um órgão. Seguem por confirmar o encaminhamento à Secretaria de Governo Digital (SGD), as designações nos demais órgãos e a adequação da política da Receita ao Decreto 13.201/2026. O aceite do piloto e a seleção das 30 operações continuam sem comprovação pública.",
+          "proximo_passo": "Até 09/01/2027, conferir novos atos de designação, inclusive na Receita, e procurar comprovação da comunicação do Ministério da Previdência à SGD. Acompanhar as políticas internas até 09/04/2027. A seleção das 30 operações será conferida no D+20 após aceite formal.",
+          "fontes": [
+            {
+              "nome": "Ministério da Previdência Social · Portaria MPS 1.173/2026 e data de divulgação",
+              "url": "https://www.gov.br/previdencia/pt-br/acesso-a-informacao/governanca/escritorio-de-governanca-de-dados/portaria-mps-no-1-173-de-15-de-dezembro-de-2026.pdf/view"
+            },
+            {
+              "nome": "Ministério da Previdência Social · Escritório de Governança de Dados e contato institucional",
+              "url": "https://www.gov.br/previdencia/pt-br/acesso-a-informacao/governanca/escritorio-de-governanca-de-dados/escritorio-de-governanca-de-dados/"
+            },
+            {
+              "nome": "Diário Oficial da União · Portaria RFB 765/2026, publicação e instituição da política",
+              "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=16%2F12%2F2026&jornal=602&pagina=24"
+            },
+            {
+              "nome": "Diário Oficial da União · Portaria RFB 765/2026, art. 13",
+              "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=16%2F12%2F2026&jornal=602&pagina=25"
+            },
+            {
+              "nome": "Diário Oficial da União · Portaria RFB 765/2026, arts. 25 a 27 e art. 34",
+              "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=16%2F12%2F2026&jornal=602&pagina=26"
+            },
+            {
+              "nome": "Governo Digital · Calendário de implementação",
+              "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/pagina-decreto"
+            }
+          ]
+        }
+      ]
     }
   ],
   "marcos": [
@@ -660,7 +697,27 @@
           "nome": "Planalto · Decreto 13.201/2026, art. 49",
           "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13201.htm"
         }
-      ]
+      ],
+      "verificacao": {
+        "data": "2026-12-21",
+        "situacao": "evidencia-pendente",
+        "resultado": "Designação confirmada no Ministério da Previdência Social pela Portaria MPS 1.173, de 15/12/2026, divulgada no portal oficial em 17/12. O contato institucional está disponível no sítio do ministério. A comunicação à SGD e a situação dos demais órgãos seguem por verificar.",
+        "proximo_passo": "Conferir atos por órgão até 09/01/2027 e procurar registros de encaminhamento à SGD. O art. 14, § 2º, do Decreto 13.201/2026 conta 15 dias a partir da designação para divulgação e envio à SGD.",
+        "fontes": [
+          {
+            "nome": "Ministério da Previdência Social · Portaria MPS 1.173/2026, arts. 1º e 2º",
+            "url": "https://www.gov.br/previdencia/pt-br/acesso-a-informacao/governanca/escritorio-de-governanca-de-dados/portaria-mps-no-1-173-de-15-de-dezembro-de-2026.pdf"
+          },
+          {
+            "nome": "Ministério da Previdência Social · Escritório de Governança de Dados e contato institucional",
+            "url": "https://www.gov.br/previdencia/pt-br/acesso-a-informacao/governanca/escritorio-de-governanca-de-dados/escritorio-de-governanca-de-dados/"
+          },
+          {
+            "nome": "Planalto · Decreto 13.201/2026, art. 14, § 2º",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13201.htm"
+          }
+        ]
+      }
     },
     {
       "id": "sgd-comite-central",
@@ -720,7 +777,27 @@
           "nome": "Planalto · Decreto 13.201/2026, art. 49",
           "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13201.htm"
         }
-      ]
+      ],
+      "verificacao": {
+        "data": "2026-12-21",
+        "situacao": "evidencia-pendente",
+        "resultado": "Política e estrutura de governança da Receita Federal confirmadas pela Portaria RFB 765, de 26/11/2026, em vigor desde a publicação em 16/12. A edição da portaria antecede o Decreto 13.201/2026. A adequação integral ao decreto e a publicação das políticas de outros órgãos seguem por verificar.",
+        "proximo_passo": "Conferir, até 09/04/2027, as políticas ou atos de adequação publicados por órgão, inclusive os instrumentos complementares da Receita previstos no art. 30 da portaria.",
+        "fontes": [
+          {
+            "nome": "Diário Oficial da União · Portaria RFB 765/2026, publicação e instituição da política",
+            "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=16%2F12%2F2026&jornal=602&pagina=24"
+          },
+          {
+            "nome": "Diário Oficial da União · Portaria RFB 765/2026, arts. 30 e 34",
+            "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=16%2F12%2F2026&jornal=602&pagina=26"
+          },
+          {
+            "nome": "Governo Digital · Calendário de implementação",
+            "url": "https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/governancadedados/pagina-decreto"
+          }
+        ]
+      }
     }
   ],
   "aceites": []

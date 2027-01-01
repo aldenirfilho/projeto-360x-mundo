@@ -8,7 +8,7 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://aldenirfilho.github.io/projeto-360x-mundo/'
 PUBLIC = (
-    '', 'en/', 'zh/', 'temas.html', 'mapa.html', 'panorama.html', 'analise.html',
+    '', 'en/', 'zh/', 'empresas-universitarias-360x.html', 'temas.html', 'mapa.html', 'panorama.html', 'analise.html',
     'codice-iii.html', 'portal-do-acarau.html', 'realmetaverso.html',
     'observatorio.html', 'rede.html', 'network-en.html', 'network-zh.html',
 )

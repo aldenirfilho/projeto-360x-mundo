@@ -2,6 +2,14 @@
 
 [Plano D em Sobral](https://plano-d-comunidade.aldenirmed.chatgpt.site/sobral/) é o ponto de partida do [plano de expansão mundial do Realmetaverso](realmetaverso.html#primeiros-passos). A [oficina Memória do Acaraú](portal-do-acarau.html#oficina) é o primeiro teste proposto. Consulte o [roteiro de avaliação](docs/piloto-1-sobral.md) antes de adaptar o exercício em outra cidade.
 
+## Descoberta e acesso públicos · 31/12/2026
+
+- [Diretório público 360X em português](rede.html) e [English public network](network-en.html), com alternativas de idioma recíprocas. Os demais conteúdos permanecem em português.
+- [Mapa XML](https://aldenirfilho.github.io/projeto-360x-mundo/sitemap.xml) com as páginas editoriais públicas. Não inclui páginas de erro, arquivos de verificação, aplicativos pessoais ou privados.
+- As páginas editoriais têm URL canônica e metadados de compartilhamento. O arquivo de verificação existente do Google foi preservado; sua presença não comprova que a propriedade esteja verificada nem que a indexação esteja concluída. A submissão do sitemap deve ser confirmada nas ferramentas oficiais de busca pelo proprietário.
+- Validação: `python3 scripts/check_static.py` e `python3 scripts/check_seo.py`.
+
+
 ## Edição de desenvolvimento · 23/11/2026
 
 O novo início conecta geopolítica, cenários condicionais e preservação humana. Inclui quatro ilustrações originais widescreen com versões WebP responsivas, explorador de três cenários em três horizontes, seis Frentes de Preservação propostas, aplicação local em Sobral e um checklist pessoal de 20 minutos.

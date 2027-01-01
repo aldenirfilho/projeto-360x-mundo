@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aldenirfilho.github.io/projeto-360x-mundo/</loc><lastmod>2026-12-20</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://aldenirfilho.github.io/projeto-360x-mundo/</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://aldenirfilho.github.io/projeto-360x-mundo/" /><xhtml:link rel="alternate" hreflang="en" href="https://aldenirfilho.github.io/projeto-360x-mundo/en/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://aldenirfilho.github.io/projeto-360x-mundo/" /></url>
+  <url><loc>https://aldenirfilho.github.io/projeto-360x-mundo/en/</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="pt-BR" href="https://aldenirfilho.github.io/projeto-360x-mundo/" /><xhtml:link rel="alternate" hreflang="en" href="https://aldenirfilho.github.io/projeto-360x-mundo/en/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://aldenirfilho.github.io/projeto-360x-mundo/" /></url>
   <url><loc>https://aldenirfilho.github.io/projeto-360x-mundo/temas.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://aldenirfilho.github.io/projeto-360x-mundo/mapa.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://aldenirfilho.github.io/projeto-360x-mundo/panorama.html</loc><lastmod>2026-11-17</lastmod></url>

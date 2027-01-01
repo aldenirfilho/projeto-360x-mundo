@@ -1,3 +1,14 @@
+## 🌐 International edition · 31/12/2026
+
+- [English homepage](https://aldenirfilho.github.io/projeto-360x-mundo/en/) · [Português](https://aldenirfilho.github.io/projeto-360x-mundo/)
+- [Realmetaverso in English](https://aldenirfilho.github.io/realmetaverso/en/)
+
+The English homepage preserves the scenarios, horizons, pilot proposals, evidence limits and the local reading mode and checklist. Existing detailed articles remain in Portuguese for now and are labelled (PT); the advanced highlighting toolbar remains on the Portuguese edition. No automatic redirection is used. Only equivalent homepages are paired using reciprocal `hreflang`, and both are included in the sitemap. This provides an international entry point without claiming that search engines have indexed it or that all content has been translated.
+
+Checks: `python3 scripts/check_static.py`, `node --check en/futuro.js`, and `node scripts/check_english.mjs` (scenario interactions, local persistence and Markdown export; not a browser rendering test).
+
+---
+
 ## Projeto Piloto 1 · 360 X Sobral–Ceará
 
 [Plano D em Sobral](https://plano-d-comunidade.aldenirmed.chatgpt.site/sobral/) é o ponto de partida do [plano de expansão mundial do Realmetaverso](realmetaverso.html#primeiros-passos). A [oficina Memória do Acaraú](portal-do-acarau.html#oficina) é o primeiro teste proposto. Consulte o [roteiro de avaliação](docs/piloto-1-sobral.md) antes de adaptar o exercício em outra cidade.

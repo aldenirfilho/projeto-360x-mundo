@@ -33,11 +33,98 @@ a{color:#006d67;text-underline-offset:.19em} a:hover{text-decoration-thickness:2
 .text{max-width:830px;margin:0 auto;padding:1.25rem 1.4rem 1.55rem;border-top:1px solid #e0ebe6;overflow-wrap:anywhere}.text .tag{color:#89601e}.text .lead{font:1.3rem/1.45 Georgia,serif;color:#006d67}.text h3{margin:1.55rem 0 .35rem}.text p{margin:.7rem 0}.text .copy{font-size:1.05rem}.text .quote,.text .eq{background:#e6f6f0;border-left:4px solid #006d67;padding:1rem}.text .eq{color:white;background:#102d40;border-color:#e8b866;font-weight:650}.text .small{font-size:.93rem;color:#536574}.scroll{max-width:100%;overflow:auto}.scroll table{border-collapse:collapse;width:100%;font-size:.95rem;min-width:510px}.scroll th,.scroll td{padding:.75rem;text-align:left;vertical-align:top}.scroll thead{background:#102d40;color:#fff}.scroll tbody tr:nth-child(odd){background:#eaf4f2}.scroll tbody th{color:#006d67}.foot{padding:2rem 0;font-size:.9rem;color:#47606b}
 @media(max-width:750px){.hero{display:block;padding:1.9rem 0 1.15rem}.journey{margin-top:1.3rem}.journey li{padding:.6rem 0 .6rem 2rem}.journey small{font-size:.85rem}.topbar{padding:1rem 0;gap:.6rem}.topbar nav{gap:.8rem}.topbar a{font-size:.85rem}.hero p{font-size:.99rem}.jump{justify-content:space-between;gap:.2rem;padding:.65rem 0}.jump a{font-size:.83rem;padding:.2rem 0}.jump a:last-child{display:none}.folio summary{padding:1rem;gap:.8rem}.folio summary strong{font-size:1rem}.text{padding:.7rem 1rem}.scroll table{min-width:438px}.scroll th,.scroll td{padding:.55rem}.band{padding:1.7rem 0}}
 @media print{.jumpbar,.topbar nav,.hero ol,.regh button,.foot a{display:none}#topo{color:#102d40;background:white}.hero{display:block;padding:1rem 0}.hero p,.hero h1 em,.brand,.brand b,.hero .tag{color:#006d67}.folio{break-before:page;border:none}.text{padding:0}.wrap{width:100%}.scroll{overflow:visible}.scroll table{min-width:0}.text h3{break-after:avoid}tr{break-inside:avoid}}
-</style></head>
+</style><style>
+#jornada{--j-navy:#102d40;--j-ink:#153449;--j-green:#00655f;--j-edge:#cddbd9;--j-pale:#e7f4ef;scroll-margin-top:110px;color:var(--j-ink);font:16px/1.45 system-ui,sans-serif;margin:2rem auto;padding:2rem 0;border-top:1px solid var(--j-edge)}
+#jornada *{box-sizing:border-box;min-width:0}
+#jornada [hidden]{display:none!important}
+#jornada :is(h2,h3,h4,p,summary,label,button,fieldset,legend,input){margin:0;padding:0;letter-spacing:normal;line-height:1.4;background:transparent;color:inherit;text-transform:none;border:0;box-shadow:none;font-family:inherit}
+#jornada a{color:var(--j-green);text-underline-offset:4px}
+#jornada :focus-visible{outline:3px solid #cb7a23;outline-offset:2px}
+#jornada .j-intro,#jornada .j-line,#jornada .j-actions{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#jornada .j-intro{margin-bottom:22px;flex-wrap:wrap}
+#jornada .j-overline{font-size:12px;color:var(--j-green);font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+#jornada h2{font:700 clamp(28px,4vw,42px)/1.12 Georgia,serif;margin:.25em 0}
+#jornada h3{font-size:19px;font-weight:750}
+#jornada .j-law{font-weight:650}
+#jornada .j-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);gap:20px;align-items:start}
+#jornada .j-editor,#jornada .j-review{padding:22px;background:#fff;border:1px solid var(--j-edge);border-radius:14px}
+#jornada button{display:inline-flex;align-items:center;justify-content:center;min-height:40px;height:auto;width:auto;padding:8px 12px;border-radius:8px;font-size:14px;font-weight:650;border:1px solid #9eb9b6;color:var(--j-green);cursor:pointer}
+#jornada button:hover{background:var(--j-pale)}
+#jornada button:disabled{color:#62747c;background:#f2f4f4;border-color:#d7e0df;cursor:default}
+#jornada .j-line{font-size:13px;color:#46606e;flex-wrap:wrap}
+#jornada :is(h3,h4){color:var(--j-navy)}
+#j-jobs{display:grid;gap:5px;margin:12px 0}
+#j-jobs button{display:grid;grid-template-columns:26px 1fr auto;gap:9px;text-align:left;width:100%;border-color:transparent;color:var(--j-ink);overflow-wrap:anywhere}
+#j-jobs button[aria-pressed=true]{border-color:var(--job);background:#f0f7f5}
+#j-jobs button span:first-child{background:var(--job);color:white;text-align:center;line-height:26px;border-radius:6px}
+#j-jobs strong{white-space:nowrap;font-variant-numeric:tabular-nums}
+#jornada #j-add{width:100%}
+#j-active:not(:empty){border-top:1px solid var(--j-edge);margin-top:18px;padding-top:8px}
+#jornada .j-remove{color:#953044;border:none;font-size:13px;padding:4px 0}
+#jornada label{display:block;font-weight:600;font-size:14px}
+#jornada input:not([type=checkbox]){display:block;padding:9px;border:1px solid #9eb6bb;border-radius:7px;font-size:16px;width:100%;height:44px;margin-top:6px;background:white}
+#jornada fieldset{margin:17px 0 3px;border-top:1px solid var(--j-edge)}
+#jornada legend{font-weight:700;font-size:14px;padding-right:10px}
+#jornada .j-days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:12px 0}
+#jornada .j-days label{position:relative;cursor:pointer}
+#jornada .j-days input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+#jornada .j-days span{display:block;text-align:center;border-radius:6px;font-size:13px;line-height:39px;border:1px solid var(--j-edge)}
+#jornada .j-days input:checked+span{color:#fff;background:var(--j-green);font-weight:800;border-color:var(--j-green)}
+#jornada .j-days input:focus-visible+span{outline:3px solid #cb7a23;outline-offset:1px}
+#jornada .j-times{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#jornada .j-invalid .j-subtotal{color:#98243e}
+#jornada .j-more,#jornada #j-print{background:var(--j-green);color:white}
+#jornada .j-total{background:var(--j-navy);padding:20px;border-radius:10px;color:white;font-variant-numeric:tabular-nums}
+#jornada .j-total .j-line{color:#e3f4f0;font-size:14px}
+#j-number{font:700 40px/1.32 system-ui,sans-serif;display:block;margin:3px 0;color:#fff}
+#jornada .j-meter{display:flex;height:12px;border-radius:6px;overflow:hidden;background:#456072;margin:7px 0 12px}
+#jornada .j-meter span{border-right:1px solid white;filter:brightness(1.6)}
+#j-state{border-left:4px solid var(--j-green);padding:12px 15px;background:var(--j-pale);font-size:14px;margin:16px 0 20px;overflow-wrap:anywhere}
+#j-state.j-alert{border-color:#a53628;color:#76261b;background:#fff0e5}
+#jornada #j-state p{margin-top:4px}
+#j-week{margin:12px 0 16px;font-size:13px;font-variant-numeric:tabular-nums}
+#jornada .j-axis{margin:0 84px 3px 36px;display:flex;justify-content:space-between;font-size:11px;color:#516a76}
+#jornada .j-day{display:grid;grid-template-columns:36px 1fr 84px;align-items:center;padding:5px 0;text-align:right}
+#jornada .j-day b{text-align:left}
+#jornada .j-track{height:16px;background:repeating-linear-gradient(90deg,#c7d6d7 0 1px,#eef3f3 1px 25%);position:relative;border-radius:3px;overflow:hidden}
+#jornada .j-track span{position:absolute;top:0;height:100%;min-width:1px;border-right:1px solid #fff8}
+#jornada .j-stripe{background:repeating-linear-gradient(135deg,#a61912 0 3px,#ffdbac 3px 6px);z-index:1}
+#j-list>div{display:grid;grid-template-columns:36px 1fr;border-top:1px solid #dee6e6;padding:6px 0;font-size:13px;overflow-wrap:anywhere}
+#jornada .j-actions{justify-content:start;flex-wrap:wrap;gap:6px;margin:15px 0 8px}
+#jornada .j-note{font-size:13px;color:#46606e}
+#jornada .j-info{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0;font-size:15px}
+#jornada .j-extra{border-top:1px solid var(--j-edge);padding:14px 0}
+#jornada .j-extra summary{cursor:pointer;font-weight:700;display:list-item}
+#jornada .j-extra summary::after{content:none}
+#jornada .j-extra p{padding-top:10px}
+@media(max-width:850px){
+ #jornada .j-grid,#jornada .j-info{grid-template-columns:1fr}
+ #jornada .j-review,#jornada .j-editor{padding:14px}
+ #jornada .j-total{padding:15px}
+ #jornada .j-days{gap:2px}
+ #jornada .j-days span{font-size:12px}
+ #jornada .j-times input{max-width:100%}
+ #jornada{scroll-margin-top:145px}
+}
+@media print{
+ html:has(#jornada) body>*:not(main),html:has(#jornada) main>*:not(#jornada),#jornada .j-actions,#jornada #j-add,#jornada #j-active,#jornada .j-note,#jornada .j-law,#jornada .j-extra{display:none!important}
+ #jornada{display:block!important;margin:0;padding:0;color:#102d40;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ #jornada .j-grid{display:block}
+ #jornada .j-editor,#jornada .j-review{padding:6px;border:0;box-shadow:none}
+ #jornada .j-line,#jornada #j-jobs button{min-height:0;padding:1px;font-size:11px}
+ #jornada .j-info{display:block;font-size:10pt}
+ #jornada .j-intro p{display:none}
+ #jornada .j-day,#jornada #j-list>div{break-inside:avoid;padding:2px 0}
+ #jornada .j-total{padding:10px}
+ #jornada #j-number{font-size:24px}
+}
+.jumpbar .jump{flex-wrap:wrap}
+</style>
+</head>
 <body><header id="topo"><div class="wrap"><div class="topbar"><div class="brand"><b>360X</b>REALMETAVERSO</div><nav aria-label="Acervo"><a href="https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/">Diário Oficial nº 068</a><a href="#art-39">Art. 39 atualizado</a> · <a href="Diario-068-Ato-98.pdf?v=art39">PDF atualizado · Art. 39 ↗</a><a href="realmetaverso.html#empresas-universitarias">360X Mundo</a><a href="https://aldenirfilho.github.io/realmetaverso/codice/#diario">Códice Vivo ↗</a></nav></div>
 <div class="hero"><div><p class="tag">DIÁRIO OFICIAL Nº 068 &nbsp; / &nbsp; ATO Nº 98 &nbsp; / &nbsp; 01.01.2027</p><h1>Bolsa de Estudos<br><em>e Empresas Universitárias</em></h1><p>No Realmetaverso, o Estado paga a base. O desempenho acadêmico e esportivo aumenta a bolsa. As empresas apresentam lances e o estudante decide com quem quer aprender.</p><p style="font-size:.88rem;color:#bde8de;margin-top:1.2rem">Ratificado por Aldenir Rocha de Oliveira Filho. Ficção do Projeto 360X, sem abertura de inscrições reais.</p></div>
 <ol class="journey"><li><b>01</b><a href="#simulador">Calcule a bolsa ↓</a><small>De R$ 1.000 a R$ 3.000 antes do reajuste.</small></li><li><b>02</b><a href="#leilao">Compare os lances ↓</a><small>Combine apoios ou encerre sem devolver o que recebeu.</small></li><li><b>03</b><a href="#estado">Confira quem pode usar a criação ↓</a><small>Diploma, exercício no Estado e liberação de cada item.</small></li></ol></div></div></header>
-<div class="jumpbar"><nav class="wrap jump" aria-label="Nesta página"><a href="#simulador">Bolsa</a><a href="#leilao">Leilão</a><a href="#acervo">Acervo</a><a href="#estado">Estado</a><a href="#regras">44 artigos</a><a href="#fontes">Fontes</a></nav></div>
+<div class="jumpbar"><nav class="wrap jump" aria-label="Nesta página"><a href="#simulador">Bolsa</a><a href="#leilao">Leilão</a><a href="#acervo">Acervo</a><a href="#estado">Estado</a><a href="#jornada">Jornada</a><a href="#regras">44 artigos</a><a href="#fontes">Fontes</a></nav></div>
 <main class="wrap"><div class="band"><aside style="padding:1rem 1.2rem;background:#e4f3ed;border-left:4px solid #006d67;margin:0 0 1.7rem;border-radius:0 .5rem .5rem 0"><strong>“Valorizar as virtudes e relevar as deficiências a fim de saná-las.”</strong> <a href="#art-3">Art. 3º</a><br>O estudante recebe apoio, adaptações e outra oportunidade de mostrar o que aprendeu. A bolsa-base permanece garantida.</aside><style>
 #simulador {
   --bs-ink:#102d40; --bs-sea:#006d67; --bs-mute:#47606b; --bs-line:#d2dfdb;
@@ -483,6 +570,45 @@ a{color:#006d67;text-underline-offset:.19em} a:hover{text-decoration-thickness:2
 }());
 </script>
 </div>
+<section id="jornada" aria-labelledby="j39-title" lang="pt-BR">
+  <div class="j-intro">
+    <div><span class="j-overline">Ato nº 98 &nbsp; / &nbsp; Arts. 38 e 39</span>
+      <h2 id="j39-title">Simulador de jornada semanal</h2>
+      <p>Combine até cinco empregos. Selecione um vínculo para editar seus turnos e veja a soma da semana.</p></div>
+    <a class="j-law" href="#art-39">Ler o art. 39 ↗</a>
+  </div>
+  <noscript>Ative o JavaScript para calcular os horários nesta página.</noscript>
+  <div class="j-grid" hidden>
+    <div class="j-editor">
+      <div class="j-line"><h3>Meus empregos</h3><span id="j-count"></span></div>
+      <div id="j-jobs"></div>
+      <button type="button" id="j-add">+ Adicionar emprego</button>
+      <div id="j-active"></div>
+    </div>
+    <div class="j-review">
+      <div class="j-total">
+        <div class="j-line"><span>Horas somadas</span><span>Limite ficcional · 120 h</span></div>
+        <strong id="j-number"></strong>
+        <div class="j-meter" aria-hidden="true"></div>
+        <div class="j-line"><span id="j-balance"></span><span id="j-occupied"></span></div>
+      </div>
+      <div id="j-state" role="status" aria-live="polite" aria-atomic="true"></div>
+      <div class="j-line"><h3>Agenda semanal</h3><span>Horário local</span></div>
+      <div id="j-week"></div>
+      <div id="j-list"></div>
+      <div class="j-actions">
+        <button type="button" id="j-example">Exemplo de 40 h</button>
+        <button type="button" id="j-clear">Limpar</button>
+        <button type="button" id="j-undo" hidden>Desfazer</button>
+        <button type="button" id="j-print">Imprimir escala</button>
+      </div>
+      <p class="j-note">Os dados ficam nesta aba e são descartados ao recarregar. Imprima ou salve em PDF para guardar a escala.</p>
+    </div>
+  </div>
+  <div class="j-info"><p><strong>Como contar.</strong> A escala se repete toda semana. Por isso, qualquer intervalo de sete dias completos tem a mesma soma. Inclua plantões e horas extras. Para excluir uma pausa, separe os turnos. A saída anterior à entrada indica o dia seguinte.</p>
+  <p><strong>Regra do Realmetaverso.</strong> O teto de 120 horas soma vínculos públicos, militares e privados. O exemplo de 40 horas ilustra o quadro do art. 38. No Brasil, aplicam-se os limites legais e profissionais, os descansos e as regras de exclusividade. O simulador calcula horários e não autoriza escalas.</p></div>
+  <details class="j-extra"><summary>Quando se aplica a exceção do art. 39?</summary><p>O § 1º exige necessidade excepcional da sociedade e falta comprovada de profissionais habilitados, ao mesmo tempo. Pelo § 2º, a autoridade pública registra a demanda, as alternativas tentadas, as horas indispensáveis, a anuência do profissional e o prazo. Há fiscalização independente e revezamento. A autorização termina quando o prazo vence ou algum requisito deixa de existir. Renovar exige nova comprovação.</p></details>
+</section>
 <section id="regras" class="band"><div class="regh"><h2>Ato nº 98 e anexos</h2><button id="expand" type="button">Abrir todos</button></div><p class="regintro">Aprovado e ratificado pelo autor em 1º de janeiro de 2027. Os 44 artigos e cinco anexos integram o Códice Vivo e o ecossistema 360X. A parte sobre o Brasil explica o que exigiria análise própria. Nenhuma vaga, bolsa ou licença real é oferecida aqui.</p>
 <details class="folio" id="projeto"><summary><span>01</span><strong>Bolsa de Estudos e Empresas Universitárias 360X</strong></summary><div class="text"><p class="tag">DIÁRIO OFICIAL Nº 068    /    ATO Nº 98</p>
 <p class="lead">Todo estudante do ensino superior recebe uma base mensal do Estado. Aprender mais e desenvolver a própria aptidão física aumentam o valor. Desde a escola, empresas ajudam a formar talentos que poderão escolher onde trabalhar.</p>
@@ -725,6 +851,7 @@ a{color:#006d67;text-underline-offset:.19em} a:hover{text-decoration-thickness:2
 <tr><th scope="row">Pesquisa em fundação privada</th><td>6 h</td><td>36 h</td></tr>
 <tr><th scope="row">Docência privada</th><td>4 h</td><td>40 h</td></tr>
 </tbody></table></div>
+<p class="copy"><a href="#jornada">Organizar até cinco empregos no simulador de jornada ↑</a></p>
 <h3 id="art-39">Art. 39   Jornada semanal no Realmetaverso</h3>
 <p class="copy">No Realmetaverso, o teto é de <strong>120 horas semanais</strong> em qualquer período de sete dias consecutivos, somados todos os vínculos públicos, militares e privados. O profissional organiza os horários e pode pactuar jornadas menores, observados os descansos e as regras próprias de cada atividade.</p>
 <p class="copy">§ 1º Só se admite ultrapassar o teto quando houver, simultaneamente, necessidade excepcional da sociedade e falta comprovada de profissionais habilitados para atendê-la.</p>
@@ -849,4 +976,223 @@ all.forEach(x=>x.addEventListener('toggle',refresh));b.onclick=()=>{const v=!all
 function route(){const t=document.getElementById(location.hash.substring(1));if(!t)return;const leaf=t.closest('.folio');if(leaf){leaf.open=true;requestAnimationFrame(()=>t.scrollIntoView({block:'start'}))}}
 window.addEventListener('hashchange',route);document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{const node=document.getElementById(a.hash.slice(1));if(node&&node.closest('.folio'))node.closest('.folio').open=true;if(a.hash===location.hash)route()}));route();
 let before=[];window.addEventListener('beforeprint',()=>{before=all.map(x=>x.open);all.forEach(x=>x.open=true)});window.addEventListener('afterprint',()=>{all.forEach((x,i)=>x.open=before[i])});})();
+</script><script>
+(function(){
+"use strict";
+const days=['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'];
+const full=['segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado','domingo'];
+const colors=['#006d67','#365eaa','#9e510e','#775295','#a83855'];
+const limit=120*60;
+const duration=n=>Math.floor(n/60)+' h'+(n%60?' '+String(n%60).padStart(2,'0')+' min':'');
+const clock=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
+const minutes=v=>/^([01]\d|2[0-3]):[0-5]\d$/.test(v)?Number(v.slice(0,2))*60+Number(v.slice(3)):null;
+const slot=(days=[0],start='08:00',end='12:00')=>({days,start,end});
+function example(){
+  return [
+    ['Serviço civil de tecnologia',[0,1],'08:00','14:00'],
+    ['Empresa A',[2,3],'08:00','13:00'],
+    ['Empresa B',[4],'08:00','16:00'],
+    ['Pesquisa em fundação privada',[5],'08:00','14:00'],
+    ['Docência privada',[5],'14:00','18:00']
+  ].map(([name,d,a,b])=>({name,slots:[slot(d,a,b)]}));
+}
+function calculate(jobs){
+  const daily=days.map(()=>[]), totals=jobs.map(()=>0), errors=[],conflicts=[];
+  let occupied=0;
+  jobs.forEach((job,j)=>job.slots.forEach((s,k)=>{
+    const a=minutes(s.start),b=minutes(s.end);
+    if(a===null||b===null||a===b||s.days.length===0){
+      errors.push({j,k,reason:!s.days.length?'Selecione um dia.':a===b&&a!==null?'Use horários diferentes. Para 24 horas, divida o plantão em dois turnos.':'Preencha a entrada e a saída.'});
+      return;
+    }
+    const add=(d,start,end)=>{if(start<end)daily[d].push({start,end,j,k})};
+    for(const day of s.days){
+      totals[j]+=(b-a+1440)%1440;
+      if(b>a)add(day,a,b);
+      else{add(day,a,1440);add((day+1)%7,0,b)}
+    }
+  }));
+  daily.forEach((arr,d)=>{
+    arr.sort((a,b)=>a.start-b.start||a.end-b.end);
+    let until=0;
+    arr.forEach((v,k)=>{
+      occupied+=Math.max(0,v.end-Math.max(until,v.start));
+      until=Math.max(until,v.end);
+      for(let first=0;first<k;first++){
+        const u=arr[first];
+        if(u.end>v.start) conflicts.push({d,a:u,b:v,start:v.start,end:Math.min(v.end,u.end)});
+      }
+    });
+  });
+  const total=totals.reduce((a,b)=>a+b,0);
+  return {totals,daily,errors,conflicts,total,occupied,over:total>limit,at:total===limit};
+}
+const root=document.getElementById('jornada');
+const find=id=>root.querySelector('#j-'+id);
+let jobs=example(),active=0,undo=null;
+const label=i=>jobs[i].name.trim()||'Emprego '+(i+1);
+function make(tag,target,txt,cls){
+  const el=document.createElement(tag);
+  if(cls)el.className=cls;
+  if(txt!==undefined)el.textContent=txt;
+  if(target)target.append(el);
+  return el;
+}
+function btn(target,txt,fn,cls){
+  const b=make('button',target,txt,cls);
+  b.type='button';
+  b.addEventListener('click',fn);
+  return b;
+}
+function change(fn){
+  undo={jobs:JSON.parse(JSON.stringify(jobs)),active};
+  fn();
+  edit();
+}
+function dirty(){
+  undo=null;
+  find('undo').hidden=true;
+  refresh();
+}
+function edit(){
+  const box=find('active');
+  box.replaceChildren();
+  find('undo').hidden=!undo;
+  if(!jobs.length){refresh();return}
+  const job=jobs[active];
+  const head=make('div',box,undefined,'j-line');
+  make('h4',head,'Emprego '+(active+1));
+  btn(head,'Remover emprego',()=>change(()=>{
+    jobs.splice(active,1);
+    active=Math.min(active,jobs.length-1);
+  }),'j-remove');
+  const lab=make('label',box,'Nome do vínculo');
+  const name=make('input',lab);
+  name.placeholder='Ex.: Hospital A';
+  name.maxLength=60;
+  name.value=job.name;
+  name.addEventListener('input',()=>{job.name=name.value;dirty()});
+  job.slots.forEach((s,k)=>{
+    const fs=make('fieldset',box);
+    make('legend',fs,'Turno '+(k+1));
+    const set=make('div',fs,undefined,'j-days');
+    days.forEach((day,d)=>{
+      const l=make('label',set);
+      const c=make('input',l);
+      c.type='checkbox';
+      c.checked=s.days.includes(d);
+      c.setAttribute('aria-label',full[d]);
+      make('span',l,day);
+      c.addEventListener('change',()=>{
+        s.days=c.checked?[...s.days,d].sort():s.days.filter(x=>x!==d);
+        dirty();
+      });
+    });
+    const times=make('div',fs,undefined,'j-times');
+    for(const field of ['start','end']){
+      const l=make('label',times,field==='start'?'Entrada':'Saída');
+      const input=make('input',l);
+      input.type='time';
+      input.required=true;
+      input.value=s[field];
+      input.addEventListener('input',()=>{s[field]=input.value;dirty()});
+    }
+    const row=make('div',fs,undefined,'j-line');
+    make('span',row,'','j-subtotal');
+    btn(row,'Excluir turno',()=>change(()=>job.slots.splice(k,1)),'j-remove').setAttribute('aria-label','Excluir turno '+(k+1));
+  });
+  btn(box,'+ Adicionar turno',()=>change(()=>job.slots.push(slot())),'j-more');
+  refresh();
+}
+function agenda(r){
+  const week=find('week'),list=find('list');
+  week.replaceChildren();
+  list.replaceChildren();
+  const axis=make('div',week,undefined,'j-axis');
+  for(const tick of ['00','06','12','18','24'])make('span',axis,tick);
+  r.daily.forEach((arr,d)=>{
+    const row=make('div',week,undefined,'j-day');
+    make('b',row,days[d]);
+    const track=make('div',row,undefined,'j-track');
+    track.setAttribute('aria-hidden','true');
+    let total=0;
+    for(const a of arr){
+      const bar=make('span',track);
+      bar.style.left=(a.start/14.4)+'%';
+      bar.style.width=((a.end-a.start)/14.4)+'%';
+      bar.style.backgroundColor=colors[a.j];
+      bar.title=label(a.j)+' · '+clock(a.start)+'–'+clock(a.end);
+      total+=a.end-a.start;
+    }
+    for(const c of r.conflicts.filter(v=>v.d===d)){
+      const clash=make('span',track,undefined,'j-stripe');
+      clash.style.left=c.start/14.4+'%';
+      clash.style.width=(c.end-c.start)/14.4+'%';
+    }
+    make('span',row,duration(total));
+    if(arr.length){
+      const block=make('div',list);
+      make('b',block,days[d]);
+      make('span',block,arr.map(v=>clock(v.start)+'–'+clock(v.end)+' · '+label(v.j)).join('  /  '));
+    }
+  });
+}
+function refresh(){
+  const r=calculate(jobs),nav=find('jobs'),state=find('state');
+  const partial=r.errors.length>0;
+  nav.replaceChildren();
+  find('count').textContent=jobs.length+' de 5';
+  find('add').disabled=jobs.length>=5;
+  jobs.forEach((job,j)=>{
+    const b=btn(nav,'',()=>{active=j;edit();find('jobs').children[j].focus()});
+    b.setAttribute('aria-pressed',String(j===active));
+    b.style.setProperty('--job',colors[j]);
+    make('span',b,String(j+1));
+    make('span',b,label(j));
+    make('strong',b,duration(r.totals[j]));
+  });
+  find('active').querySelectorAll('fieldset').forEach((fs,k)=>{
+    const s=jobs[active].slots[k],err=r.errors.find(e=>e.j===active&&e.k===k);
+    const a=minutes(s.start),b=minutes(s.end);
+    fs.querySelector('.j-subtotal').textContent=err?err.reason:duration(((b-a+1440)%1440)*s.days.length)+(b<a?' · vira o dia':'');
+    fs.classList.toggle('j-invalid',!!err);
+  });
+  find('number').textContent=duration(r.total);
+  find('balance').textContent=partial?'Soma parcial':r.over?duration(r.total-limit)+' acima do teto':r.at?'Teto atingido':duration(limit-r.total)+' abaixo do teto';
+  find('occupied').textContent='Tempo ocupado: '+duration(r.occupied);
+  const meter=root.querySelector('.j-meter');
+  meter.replaceChildren();
+  r.totals.forEach((t,j)=>{
+    if(!t)return;
+    const item=make('span',meter);
+    item.style.width=t/Math.max(r.total,limit)*100+'%';
+    item.style.backgroundColor=colors[j];
+  });
+  state.replaceChildren();
+  state.className=r.over||r.conflicts.length||partial?'j-alert':'';
+  make('strong',state,(partial?'Soma parcial · ':'')+(r.over?'Acima de 120 horas':r.at?'No teto de 120 horas':r.total?'Abaixo de 120 horas':'Sem horas lançadas'));
+  if(!r.total&&!partial)make('p',state,'Adicione um emprego e marque os dias de início de cada turno.');
+  for(const e of r.errors)make('p',state,label(e.j)+' · turno '+(e.k+1)+': '+e.reason+' Turno fora da soma.');
+  const who=x=>label(x.j)+' (emprego '+(x.j+1)+', turno '+(x.k+1)+')';
+  if(r.conflicts.length){
+    make('p',state,'Sobreposição de horários. A soma inclui todos os lançamentos. O tempo ocupado conta cada minuto uma vez.');
+    for(const c of r.conflicts.slice(0,4))make('p',state,days[c.d]+' '+clock(c.start)+'–'+clock(c.end)+': '+who(c.a)+' e '+who(c.b)+'.');
+    if(r.conflicts.length>4)make('p',state,'Mais '+(r.conflicts.length-4)+' sobreposições. Consulte as faixas listradas.');
+  }else if(!partial&&r.total)make('p',state,'Sem sobreposição de turnos.');
+  if(r.over)make('p',state,'Revise a escala. A exceção dos §§ 1º e 2º exige comprovação e decisão da autoridade pública.');
+  find('print').disabled=!!(partial||!r.total);
+  agenda(r);
+}
+find('add').onclick=()=>{
+  if(jobs.length===5)return;
+  change(()=>{active=jobs.length;jobs.push({name:'',slots:[slot([active])]})});
+  find('active').querySelector('input').focus();
+};
+find('clear').onclick=()=>change(()=>{jobs=[];active=-1});
+find('example').onclick=()=>change(()=>{jobs=example();active=0});
+find('undo').onclick=()=>{if(undo){jobs=undo.jobs;active=undo.active;undo=null;edit()}};
+find('print').onclick=()=>window.print();
+root.querySelector('.j-grid').hidden=false;
+edit();
+})();
 </script></body></html>

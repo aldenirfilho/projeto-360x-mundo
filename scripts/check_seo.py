@@ -8,7 +8,7 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://aldenirfilho.github.io/projeto-360x-mundo/'
 PUBLIC = (
-    '', 'temas.html', 'mapa.html', 'panorama.html', 'analise.html',
+    '', 'en/', 'temas.html', 'mapa.html', 'panorama.html', 'analise.html',
     'codice-iii.html', 'portal-do-acarau.html', 'realmetaverso.html',
     'observatorio.html', 'rede.html', 'network-en.html',
 )
@@ -18,7 +18,7 @@ TARGETS = {
     'https://aldenirfilho.github.io/NEXUS-360-X-IA/',
     'https://aldenirfilho.github.io/aldenirmed89/',
 }
-NS = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
+NS = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9', 'x': 'http://www.w3.org/1999/xhtml'}
 
 class Page(HTMLParser):
     def __init__(self, route):
@@ -27,7 +27,7 @@ class Page(HTMLParser):
         self.title = ''
         self.in_title = False
         self.lang = None
-        self.feed((ROOT / (route or 'index.html')).read_text())
+        self.feed((ROOT / (route + 'index.html' if not route or route.endswith('/') else route)).read_text())
 
     def handle_starttag(self, tag, attrs):
         attr = dict(attrs)
@@ -68,7 +68,7 @@ titles = []
 descriptions = []
 pages = {route: Page(route) for route in PUBLIC}
 for route, page in pages.items():
-    assert page.lang == ('en' if route == 'network-en.html' else 'pt-BR'), route
+    assert page.lang == ('en' if route in ('en/', 'network-en.html') else 'pt-BR'), route
     assert page.title.strip(), route
     titles.append(page.title)
     assert page.meta.get('description', '').strip(), route
@@ -81,7 +81,7 @@ for route, page in pages.items():
         assert page.meta.get(prop), (route, prop)
     image = page.meta.get('og:image')
     assert image and image.startswith(BASE) and (ROOT / urlsplit(image).path.split('/projeto-360x-mundo/', 1)[1]).is_file(), (route, image)
-    if route not in ('rede.html', 'network-en.html'):
+    if route not in ('', 'en/', 'rede.html', 'network-en.html'):
         assert not page.alternates, (route, 'untranslated page must not declare hreflang')
 assert len(titles) == len(set(titles)), titles
 assert len(descriptions) == len(set(descriptions)), descriptions
@@ -91,6 +91,18 @@ for route, other in (('rede.html', 'network-en.html'), ('network-en.html', 'rede
     assert page.alternates == alternates, page.alternates
     assert other in page.hrefs, route
     assert TARGETS <= page.hrefs, (route, TARGETS - page.hrefs)
+home_pair = {'pt-BR': BASE, 'en': BASE + 'en/', 'x-default': BASE}
+for route, target in (('', 'en/'), ('en/', '../')):
+    assert pages[route].alternates == home_pair, (route, pages[route].alternates)
+    assert target in pages[route].hrefs, (route, target)
+pairs = {'': home_pair, 'en/': home_pair, 'rede.html': alternates, 'network-en.html': alternates}
+for entry in entries:
+    route = entry.findtext('s:loc', namespaces=NS)[len(BASE):]
+    links = {link.attrib['hreflang']: link.attrib['href'] for link in entry.findall('x:link', NS)}
+    assert links == pairs.get(route, {}), (route, links)
+for route in ('rede.html', 'network-en.html'):
+    assert {'en/', 'https://aldenirfilho.github.io/realmetaverso/en/'} <= pages[route].hrefs, route
+assert '../network-en.html' in pages['en/'].hrefs
 home = pages['']
 assert {'rede.html', 'network-en.html'} <= home.hrefs
 assert TARGETS - {BASE, 'https://aldenirfilho.github.io/aldenirmed89/'} <= home.hrefs

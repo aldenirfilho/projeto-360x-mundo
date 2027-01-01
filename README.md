@@ -4,11 +4,23 @@
 
 ## Descoberta e acesso públicos · 31/12/2026
 
-- [Diretório público 360X em português](rede.html) e [English public network](network-en.html), com alternativas de idioma recíprocas. Os demais conteúdos permanecem em português.
+- [Diretório público 360X em português](rede.html) e [English public network](network-en.html), com alternativas de idioma recíprocas. A página inicial possui também uma versão integral em inglês; os conteúdos detalhados ainda não traduzidos permanecem em português.
 - [Mapa XML](https://aldenirfilho.github.io/projeto-360x-mundo/sitemap.xml) com as páginas editoriais públicas. Não inclui páginas de erro, arquivos de verificação, aplicativos pessoais ou privados.
 - As páginas editoriais têm URL canônica e metadados de compartilhamento. O arquivo de verificação existente do Google foi preservado; sua presença não comprova que a propriedade esteja verificada nem que a indexação esteja concluída. A submissão do sitemap deve ser confirmada nas ferramentas oficiais de busca pelo proprietário.
 - Validação: `python3 scripts/check_static.py` e `python3 scripts/check_seo.py`.
 
+
+## 🌐 International edition · 31/12/2026
+
+- [English homepage](https://aldenirfilho.github.io/projeto-360x-mundo/en/) · [Português](https://aldenirfilho.github.io/projeto-360x-mundo/)
+- [Realmetaverso in English](https://aldenirfilho.github.io/realmetaverso/en/)
+
+The English homepage preserves the scenarios, horizons, pilot proposals, evidence limits and the local reading mode and checklist. Existing detailed articles remain in Portuguese for now and are labelled (PT); the advanced highlighting toolbar remains on the Portuguese edition. No automatic redirection is used. Only equivalent homepages are paired using reciprocal `hreflang`, and both are included in the sitemap. This provides an international entry point without claiming that search engines have indexed it or that all content has been translated.
+
+Checks: `python3 scripts/check_static.py`, `node --check en/futuro.js`, and `node scripts/check_english.mjs` (scenario interactions, local persistence and Markdown export; not a browser rendering test).
+
+
+---
 
 ## Edição de desenvolvimento · 23/11/2026
 

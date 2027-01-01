@@ -1,0 +1,6 @@
+/* Chinese typography: system CJK fallback; no third-party font requests. */
+html:lang(zh-Hans){--f-body:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;--f-display:"Songti SC","Noto Serif CJK SC","Microsoft YaHei",serif}
+html:lang(zh-Hans) body{line-height:1.75;overflow-wrap:anywhere}
+html.x-dys:lang(zh-Hans){--f-body:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;--f-display:var(--f-body)}
+html.x-dys:lang(zh-Hans) body{line-height:2;letter-spacing:.025em}
+html:lang(zh-Hans) .eyebrow,html:lang(zh-Hans) .brand small{letter-spacing:.055em}

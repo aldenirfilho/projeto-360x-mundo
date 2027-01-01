@@ -1,10 +1,20 @@
+## 简体中文 · 31/12/2026
+
+[世界360X（简体中文）](https://aldenirfilho.github.io/projeto-360x-mundo/zh/) · [360X公开目录](https://aldenirfilho.github.io/projeto-360x-mundo/network-zh.html)
+
+A edição em chinês simplificado traduz integralmente a página inicial e o diretório público, inclusive os cenários, nove combinações de horizontes, checklist local, navegação, metadados e textos alternativos. Links para conteúdos ainda não traduzidos são identificados. O acervo detalhado em português permanece preservado; a barra avançada de marcações continua disponível apenas no original PT, e o modo de leitura chinês usa fontes CJK do sistema. O sitemap e os metadados declaram apenas pares/grupos de páginas equivalentes em PT/EN/zh-Hans. Os links a traduções do Realmetaverso seguem as rotas internacionais coordenadas no projeto e requerem a publicação correspondente.
+
+Verificações: `python3 scripts/check_static.py`, `python3 scripts/check_seo.py`, `node --check zh/futuro.js` e `node scripts/check_chinese.mjs`.
+
+---
+
 ## Projeto Piloto 1 · 360 X Sobral–Ceará
 
 [Plano D em Sobral](https://plano-d-comunidade.aldenirmed.chatgpt.site/sobral/) é o ponto de partida do [plano de expansão mundial do Realmetaverso](realmetaverso.html#primeiros-passos). A [oficina Memória do Acaraú](portal-do-acarau.html#oficina) é o primeiro teste proposto. Consulte o [roteiro de avaliação](docs/piloto-1-sobral.md) antes de adaptar o exercício em outra cidade.
 
 ## Descoberta e acesso públicos · 31/12/2026
 
-- [Diretório público 360X em português](rede.html) e [English public network](network-en.html), com alternativas de idioma recíprocas. A página inicial possui também uma versão integral em inglês; os conteúdos detalhados ainda não traduzidos permanecem em português.
+- [Diretório público 360X em português](rede.html) e [English public network](network-en.html), com alternativas de idioma recíprocas. A página inicial possui também versões integrais em inglês e chinês simplificado; os conteúdos detalhados ainda não traduzidos permanecem em português.
 - [Mapa XML](https://aldenirfilho.github.io/projeto-360x-mundo/sitemap.xml) com as páginas editoriais públicas. Não inclui páginas de erro, arquivos de verificação, aplicativos pessoais ou privados.
 - As páginas editoriais têm URL canônica e metadados de compartilhamento. O arquivo de verificação existente do Google foi preservado; sua presença não comprova que a propriedade esteja verificada nem que a indexação esteja concluída. A submissão do sitemap deve ser confirmada nas ferramentas oficiais de busca pelo proprietário.
 - Validação: `python3 scripts/check_static.py` e `python3 scripts/check_seo.py`.

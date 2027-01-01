@@ -27,7 +27,7 @@ class Page(HTMLParser):
 # Arquivos do Google com o código de propriedade são respostas de texto.
 # Exija nome e conteúdo correspondentes e mantenha todas as páginas no teste.
 pages = {}
-for path in sorted([*ROOT.glob('*.html'), *(ROOT / 'en').glob('*.html')]):
+for path in sorted([*ROOT.glob('*.html'), *(ROOT / 'en').glob('*.html'), *(ROOT / 'zh').glob('*.html')]):
     text = path.read_text()
     if (re.fullmatch(r'google[0-9a-f]{16}\.html', path.name)
             and text.strip() == 'google-site-verification: ' + path.name):

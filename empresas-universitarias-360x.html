@@ -119,6 +119,29 @@ a{color:#006d67;text-underline-offset:.19em} a:hover{text-decoration-thickness:2
  #jornada #j-number{font-size:24px}
 }
 .jumpbar .jump{flex-wrap:wrap}
+
+#jornada .j-shelf{padding:18px 20px;margin:0 0 18px;border:1px solid #b9d5cf;border-radius:12px;background:#f1f8f5;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 20px;align-items:start}
+#jornada .j-row-save,#jornada .j-file-row{display:flex;align-items:end;gap:7px;flex-wrap:wrap}
+#jornada .j-row-save label{flex:1 1 150px}
+#jornada .j-row-save select,#jornada .j-row-save input{display:block;background:#fff;border:1px solid #9eb6bb;border-radius:7px;font:16px system-ui;color:#153449;width:100%;height:44px;margin-top:6px;padding:8px}
+#jornada .j-shelf button{background:white;min-height:44px}
+#jornada .j-shelf button:hover{background:#e2f2ef}
+#jornada #j-save:enabled{background:#00655f;color:#fff}
+#jornada #j-delete:enabled{color:#942939}
+#jornada #j-feedback{font-size:14px;align-self:center;font-weight:600;overflow-wrap:anywhere;color:#075751}
+#jornada #j-feedback.j-save-error{color:#982638}
+#jornada .j-storage-note{font-size:13px;color:#415d6b;grid-column:1/-1}
+#jornada .j-file-row{justify-content:end}
+#jornada #j-print-title{overflow-wrap:anywhere}
+@media(max-width:880px){
+ #jornada .j-shelf{grid-template-columns:1fr;padding:12px}
+ #jornada .j-file-row{justify-content:start}
+ #jornada .j-row-save label{flex:1 1 100%}
+}
+@media print{
+ #jornada .j-shelf{display:none!important}
+ #jornada #j-print-title[hidden]{display:block!important}
+}
 </style>
 </head>
 <body><header id="topo"><div class="wrap"><div class="topbar"><div class="brand"><b>360X</b>REALMETAVERSO</div><nav aria-label="Acervo"><a href="https://aldenirfilho.github.io/realmetaverso/empresas-universitarias-360x/">Diário Oficial nº 068</a><a href="#art-39">Art. 39 atualizado</a> · <a href="Diario-068-Ato-98.pdf?v=art39-5">PDF atualizado · Art. 39 ↗</a><a href="realmetaverso.html#empresas-universitarias">360X Mundo</a><a href="https://aldenirfilho.github.io/realmetaverso/codice/#diario">Códice Vivo ↗</a></nav></div>
@@ -578,6 +601,30 @@ a{color:#006d67;text-underline-offset:.19em} a:hover{text-decoration-thickness:2
     <a class="j-law" href="#art-39">Ler o art. 39 ↗</a>
   </div>
   <noscript>Ative o JavaScript para calcular os horários nesta página.</noscript>
+  <div class="j-shelf" hidden>
+    <div class="j-row-save">
+      <label>Nome da escala
+        <input id="j-title" type="text" maxlength="64" autocomplete="off" placeholder="Ex.: Plantões de março">
+      </label>
+      <button id="j-save" type="button">Salvar escala</button>
+      <button id="j-copy" type="button" hidden>Duplicar</button>
+    </div>
+    <div class="j-row-save">
+      <label>Minhas escalas
+        <select id="j-saved" aria-label="Minhas escalas"></select>
+      </label>
+      <button id="j-open" type="button">Abrir escala</button>
+      <button id="j-delete" type="button">Excluir</button>
+    </div>
+    <p role="status" id="j-feedback" aria-live="polite"></p>
+    <div class="j-file-row">
+      <button type="button" id="j-export">Exportar escala</button>
+      <button type="button" id="j-import">Importar escala</button>
+      <input type="file" hidden id="j-upload" accept=".json,application/json" aria-label="Arquivo da escala">
+    </div>
+    <p class="j-storage-note">O rascunho volta ao reabrir este site no mesmo navegador e dispositivo. Use <b>Salvar escala</b> para guardar versões por nome. Em dispositivo compartilhado, outras pessoas com o mesmo perfil podem vê-las. Os dados ficam neste navegador. Limpar os dados do site ou fechar uma sessão privada pode apagá-los. Para trocar de portal ou aparelho, exporte o arquivo JSON e importe-o no destino.</p>
+  </div>
+  <h3 id="j-print-title" hidden></h3>
   <div class="j-grid" hidden>
     <div class="j-editor">
       <div class="j-line"><h3>Meus empregos</h3><span id="j-count"></span></div>
@@ -602,7 +649,7 @@ a{color:#006d67;text-underline-offset:.19em} a:hover{text-decoration-thickness:2
         <button type="button" id="j-undo" hidden>Desfazer</button>
         <button type="button" id="j-print">Imprimir escala</button>
       </div>
-      <p class="j-note">Os dados ficam nesta aba e são descartados ao recarregar. Imprima ou salve em PDF para guardar a escala.</p>
+      <p class="j-note">Ao imprimir, escolha “Salvar como PDF” para levar a agenda. Para voltar a editá-la em outro navegador, use “Exportar escala”.</p>
     </div>
   </div>
   <div class="j-info"><p><strong>Como contar.</strong> A escala se repete toda semana. Por isso, qualquer intervalo de sete dias completos tem a mesma soma. Inclua plantões e horas extras. Para excluir uma pausa, separe os turnos. A saída anterior à entrada indica o dia seguinte.</p>
@@ -1045,14 +1092,16 @@ function btn(target,txt,fn,cls){
   return b;
 }
 function change(fn){
-  undo={jobs:JSON.parse(JSON.stringify(jobs)),active};
+  undo={jobs:JSON.parse(JSON.stringify(jobs)),active,current,title:title.value};
   fn();
   edit();
+  write();
 }
 function dirty(){
   undo=null;
   find('undo').hidden=true;
   refresh();
+  write();
 }
 function edit(){
   const box=find('active');
@@ -1101,7 +1150,7 @@ function edit(){
     make('span',row,'','j-subtotal');
     btn(row,'Excluir turno',()=>change(()=>job.slots.splice(k,1)),'j-remove').setAttribute('aria-label','Excluir turno '+(k+1));
   });
-  btn(box,'+ Adicionar turno',()=>change(()=>job.slots.push(slot())),'j-more');
+  btn(box,'+ Adicionar turno',()=>change(()=>job.slots.push(slot())),'j-more').disabled=job.slots.length>=300;
   refresh();
 }
 function agenda(r){
@@ -1144,7 +1193,7 @@ function refresh(){
   find('count').textContent=jobs.length+' de 5';
   find('add').disabled=jobs.length>=5;
   jobs.forEach((job,j)=>{
-    const b=btn(nav,'',()=>{active=j;edit();find('jobs').children[j].focus()});
+    const b=btn(nav,'',()=>{active=j;edit();write();find('jobs').children[j].focus()});
     b.setAttribute('aria-pressed',String(j===active));
     b.style.setProperty('--job',colors[j]);
     make('span',b,String(j+1));
@@ -1188,11 +1237,174 @@ find('add').onclick=()=>{
   change(()=>{active=jobs.length;jobs.push({name:'',slots:[slot([active])]})});
   find('active').querySelector('input').focus();
 };
-find('clear').onclick=()=>change(()=>{jobs=[];active=-1});
-find('example').onclick=()=>change(()=>{jobs=example();active=0});
-find('undo').onclick=()=>{if(undo){jobs=undo.jobs;active=undo.active;undo=null;edit()}};
+find('clear').onclick=()=>change(()=>{jobs=[];active=-1;current=null;title.value=''});
+find('example').onclick=()=>change(()=>{jobs=example();active=0;current=null;title.value=''});
+find('undo').onclick=()=>{if(undo){current=undo.current;show(undo);write()}};
 find('print').onclick=()=>window.print();
+// Um único registro por origem mantém a lista e o rascunho na mesma gravação.
+const key='360x.ato98.jornada.v1';
+const title=find('title'), picker=find('saved'), feedback=find('feedback');
+let saved=[],current=null,raw=null,locked=false,lastStatus='';
+const snapshot=()=>({jobs,active,title:title.value});
+const nameOf=s=>s.trim().toLocaleLowerCase('pt-BR');
+function notify(msg,fail=false){
+  if(lastStatus!==msg)feedback.textContent=msg;
+  feedback.classList.toggle('j-save-error',fail);
+  lastStatus=msg;
+}
+function valid(s){
+  if(!s||typeof s.title!=='string'||s.title.length>64||!Array.isArray(s.jobs)||s.jobs.length>5)return false;
+  if(!Number.isInteger(s.active)||s.active<(s.jobs.length?0:-1)||s.active>=s.jobs.length)return false;
+  return s.jobs.every(j=>j&&typeof j.name==='string'&&j.name.length<=60&&Array.isArray(j.slots)&&j.slots.length<=300&&j.slots.every(v=>v&&Array.isArray(v.days)&&v.days.length<=7&&new Set(v.days).size===v.days.length&&v.days.every(d=>Number.isInteger(d)&&d>=0&&d<=6)&&[v.start,v.end].every(h=>typeof h==='string'&&(h===''||minutes(h)!==null))));
+}
+function syncButtons(){
+  find('save').textContent=current===null?'Salvar escala':'Salvar alterações';
+  find('copy').hidden=current===null;
+  find('save').disabled=locked;
+  find('copy').disabled=locked;
+  find('open').disabled=picker.disabled=!saved.length;
+  find('delete').disabled=locked||!saved.length;
+  find('print-title').textContent=title.value.trim();
+}
+function choices(selected){
+  picker.replaceChildren();
+  if(!saved.length)make('option',picker,'Nenhuma escala salva').value='';
+  saved.forEach((s,i)=>{
+    const o=make('option',picker,s.title+' · '+duration(calculate(s.jobs).total));
+    o.value=String(i);
+    o.selected=i===selected;
+  });
+  syncButtons();
+}
+function freeze(reason){
+  locked=true;
+  syncButtons();
+  notify(reason+' Exporte sua escala antes de sair.',true);
+}
+function write(next=saved,id=current,message='Rascunho salvo neste navegador.'){
+  syncButtons();
+  if(locked)return false;
+  try{
+    const storage=window.localStorage;
+    if(storage.getItem(key)!==raw){
+      freeze('As escalas mudaram em outra aba. Recarregue para ver a versão mais recente.');
+      return false;
+    }
+    const data=snapshot();
+    if(!valid(data)){notify('Confira a quantidade de turnos e os horários. Alterações pendentes.',true);return false}
+    const value=JSON.stringify({version:1,saved:next,current:id,draft:data});
+    storage.setItem(key,value);
+    raw=value;
+    saved=next;
+    current=id;
+    syncButtons();
+    notify(message);
+    return true;
+  }catch{
+    notify('O navegador não conseguiu gravar. Exporte sua escala antes de sair.',true);
+    return false;
+  }
+}
+function show(s){
+  jobs=JSON.parse(JSON.stringify(s.jobs));
+  active=s.active;
+  title.value=s.title;
+  undo=null;
+  edit();
+}
+function initLibrary(){
+  root.querySelector('.j-shelf').hidden=false;
+  try{
+    raw=window.localStorage.getItem(key);
+    if(raw!==null){
+      const x=JSON.parse(raw);
+      if(x.version!==1||!Array.isArray(x.saved)||!x.saved.every(s=>valid(s)&&s.title.trim())||!valid(x.draft)||
+        !(x.current===null||Number.isInteger(x.current)&&x.current>=0&&x.current<x.saved.length))throw Error('formato');
+      saved=x.saved;
+      current=x.current;
+      show(x.draft);
+      notify('Último rascunho recuperado. Continue de onde parou.');
+    }else notify('Edite o exemplo ou escolha Limpar para começar. O rascunho será salvo automaticamente.');
+  }catch{freeze('Armazenamento indisponível ou ilegível.')}
+  choices(current);
+}
+function changed(){
+  return current===null?!!(title.value.trim()||jobs.length&&JSON.stringify(jobs)!==JSON.stringify(example())):
+   JSON.stringify(jobs)!==JSON.stringify(saved[current].jobs)||title.value!==saved[current].title;
+}
+function replaceDraft(){
+  return !changed()||window.confirm('Substituir o rascunho atual? Guarde as alterações em “Salvar escala” ou “Salvar alterações” se quiser mantê-las.');
+}
+function save(copy){
+  let name=title.value.trim();
+  if(!name){notify('Digite um nome para a escala.',true);title.focus();return}
+  const creating=copy||current===null;
+  const exists=n=>saved.some((s,i)=>(creating||current!==i)&&nameOf(s.title)===nameOf(n));
+  if(copy&&exists(name)){
+    let n=2;
+    while(exists(name.slice(0,52)+' ('+n+')'))n++;
+    name=name.slice(0,52)+' ('+n+')';
+  }
+  if(exists(name)){notify('Esse nome já existe. Abra a escala salva ou use outro nome.',true);title.focus();return}
+  const next=saved.slice(),id=creating?next.length:current;
+  title.value=name;
+  next[id]=JSON.parse(JSON.stringify(snapshot()));
+  if(write(next,id,'Escala “'+name+'” salva neste navegador.'))choices(id);
+}
+find('save').onclick=()=>save(false);
+find('copy').onclick=()=>save(true);
+find('open').onclick=()=>{
+  const i=Number(picker.value);
+  if(!saved[i]||!replaceDraft())return;
+  show(saved[i]);
+  current=i;
+  write(saved,i,'Escala “'+saved[i].title+'” aberta para edição.');
+};
+find('delete').onclick=()=>{
+  const i=Number(picker.value),s=saved[i];
+  if(!s||!window.confirm('Excluir “'+s.title+'” das escalas salvas?'+(current===i?' O rascunho aberto também será apagado.':'')))return;
+  const previous=snapshot(),oldUndo=undo;
+  const id=current===i?null:current!==null&&current>i?current-1:current;
+  if(current===i)show({jobs:[],active:-1,title:''});
+  if(write(saved.filter((_,k)=>k!==i),id,'Escala excluída.')){
+    undo=null;
+    find('undo').hidden=true;
+    choices(id);
+  }else{show(previous);undo=oldUndo;edit()}
+};
+title.addEventListener('input',()=>write());
+title.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();save(false)}});
+find('export').onclick=()=>{
+  const data=JSON.stringify({format:'360X-39',version:1,scale:snapshot()},null,2);
+  const url=URL.createObjectURL(new Blob([data],{type:'application/json'}));
+  const a=document.createElement('a');
+  a.href=url;
+  a.download='Escala-360X-'+(title.value.trim()||'rascunho').replace(/[^a-z0-9À-ÿ_-]+/gi,'-')+'.json';
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+};
+find('import').onclick=()=>find('upload').click();
+find('upload').onchange=async e=>{
+  const file=e.target.files[0];
+  e.target.value='';
+  if(!file)return;
+  try{
+    if(file.size>1024*1024)throw Error('tamanho');
+    const v=JSON.parse(await file.text());
+    if(v.format!=='360X-39'||v.version!==1||!valid(v.scale))throw Error('formato');
+    if(!replaceDraft())return;
+    current=null;
+    show(v.scale);
+    write(saved,null,'Escala importada como rascunho. Confira o nome e clique em Salvar escala.');
+  }catch{notify('Arquivo inválido. Use o JSON exportado pelo simulador (até 1 MB).',true)}
+};
+window.addEventListener('storage',e=>{
+  if((e.key===key||e.key===null)&&!locked){
+    try{if(window.localStorage.getItem(key)!==raw)freeze('Outra aba alterou as escalas. Recarregue para atualizar.')}catch{freeze('O armazenamento foi bloqueado.')}
+  }
+});
 root.querySelector('.j-grid').hidden=false;
+initLibrary();
 edit();
 })();
 </script></body></html>

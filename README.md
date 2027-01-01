@@ -1,3 +1,15 @@
+## Projeto Piloto 1 · 360 X Sobral–Ceará
+
+[Plano D em Sobral](https://plano-d-comunidade.aldenirmed.chatgpt.site/sobral/) é o ponto de partida do [plano de expansão mundial do Realmetaverso](realmetaverso.html#primeiros-passos). A [oficina Memória do Acaraú](portal-do-acarau.html#oficina) é o primeiro teste proposto. Consulte o [roteiro de avaliação](docs/piloto-1-sobral.md) antes de adaptar o exercício em outra cidade.
+
+## Descoberta e acesso públicos · 31/12/2026
+
+- [Diretório público 360X em português](rede.html) e [English public network](network-en.html), com alternativas de idioma recíprocas. A página inicial possui também uma versão integral em inglês; os conteúdos detalhados ainda não traduzidos permanecem em português.
+- [Mapa XML](https://aldenirfilho.github.io/projeto-360x-mundo/sitemap.xml) com as páginas editoriais públicas. Não inclui páginas de erro, arquivos de verificação, aplicativos pessoais ou privados.
+- As páginas editoriais têm URL canônica e metadados de compartilhamento. O arquivo de verificação existente do Google foi preservado; sua presença não comprova que a propriedade esteja verificada nem que a indexação esteja concluída. A submissão do sitemap deve ser confirmada nas ferramentas oficiais de busca pelo proprietário.
+- Validação: `python3 scripts/check_static.py` e `python3 scripts/check_seo.py`.
+
+
 ## 🌐 International edition · 31/12/2026
 
 - [English homepage](https://aldenirfilho.github.io/projeto-360x-mundo/en/) · [Português](https://aldenirfilho.github.io/projeto-360x-mundo/)
@@ -7,11 +19,8 @@ The English homepage preserves the scenarios, horizons, pilot proposals, evidenc
 
 Checks: `python3 scripts/check_static.py`, `node --check en/futuro.js`, and `node scripts/check_english.mjs` (scenario interactions, local persistence and Markdown export; not a browser rendering test).
 
+
 ---
-
-## Projeto Piloto 1 · 360 X Sobral–Ceará
-
-[Plano D em Sobral](https://plano-d-comunidade.aldenirmed.chatgpt.site/sobral/) é o ponto de partida do [plano de expansão mundial do Realmetaverso](realmetaverso.html#primeiros-passos). A [oficina Memória do Acaraú](portal-do-acarau.html#oficina) é o primeiro teste proposto. Consulte o [roteiro de avaliação](docs/piloto-1-sobral.md) antes de adaptar o exercício em outra cidade.
 
 ## Edição de desenvolvimento · 23/11/2026
 

@@ -1,4 +1,4 @@
-"""Validate the editorial crawl surface and language pair without dependencies."""
+"""Validate the editorial crawl surface and language groups without dependencies."""
 from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
@@ -8,9 +8,9 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://aldenirfilho.github.io/projeto-360x-mundo/'
 PUBLIC = (
-    '', 'en/', 'temas.html', 'mapa.html', 'panorama.html', 'analise.html',
+    '', 'en/', 'zh/', 'temas.html', 'mapa.html', 'panorama.html', 'analise.html',
     'codice-iii.html', 'portal-do-acarau.html', 'realmetaverso.html',
-    'observatorio.html', 'rede.html', 'network-en.html',
+    'observatorio.html', 'rede.html', 'network-en.html', 'network-zh.html',
 )
 TARGETS = {
     BASE,
@@ -68,7 +68,7 @@ titles = []
 descriptions = []
 pages = {route: Page(route) for route in PUBLIC}
 for route, page in pages.items():
-    assert page.lang == ('en' if route in ('en/', 'network-en.html') else 'pt-BR'), route
+    assert page.lang == ('zh-Hans' if route in ('zh/', 'network-zh.html') else ('en' if route in ('en/', 'network-en.html') else 'pt-BR')), route
     assert page.title.strip(), route
     titles.append(page.title)
     assert page.meta.get('description', '').strip(), route
@@ -81,32 +81,34 @@ for route, page in pages.items():
         assert page.meta.get(prop), (route, prop)
     image = page.meta.get('og:image')
     assert image and image.startswith(BASE) and (ROOT / urlsplit(image).path.split('/projeto-360x-mundo/', 1)[1]).is_file(), (route, image)
-    if route not in ('', 'en/', 'rede.html', 'network-en.html'):
+    if route not in ('', 'en/', 'zh/', 'rede.html', 'network-en.html', 'network-zh.html'):
         assert not page.alternates, (route, 'untranslated page must not declare hreflang')
 assert len(titles) == len(set(titles)), titles
 assert len(descriptions) == len(set(descriptions)), descriptions
-alternates = {'pt-BR': BASE + 'rede.html', 'en': BASE + 'network-en.html', 'x-default': BASE + 'rede.html'}
-for route, other in (('rede.html', 'network-en.html'), ('network-en.html', 'rede.html')):
+alternates = {'pt-BR': BASE + 'rede.html', 'en': BASE + 'network-en.html', 'zh-Hans': BASE + 'network-zh.html', 'x-default': BASE + 'rede.html'}
+directory_targets = ('rede.html', 'network-en.html', 'network-zh.html')
+for route in directory_targets:
     page = pages[route]
     assert page.alternates == alternates, page.alternates
-    assert other in page.hrefs, route
+    assert set(directory_targets) - {route} <= page.hrefs, route
     assert TARGETS <= page.hrefs, (route, TARGETS - page.hrefs)
-home_pair = {'pt-BR': BASE, 'en': BASE + 'en/', 'x-default': BASE}
-for route, target in (('', 'en/'), ('en/', '../')):
-    assert pages[route].alternates == home_pair, (route, pages[route].alternates)
-    assert target in pages[route].hrefs, (route, target)
-pairs = {'': home_pair, 'en/': home_pair, 'rede.html': alternates, 'network-en.html': alternates}
+home_group = {'pt-BR': BASE, 'en': BASE + 'en/', 'zh-Hans': BASE + 'zh/', 'x-default': BASE}
+for route, targets in (('', {'en/', 'zh/'}), ('en/', {'../', '../zh/'}), ('zh/', {'../', '../en/'})):
+    assert pages[route].alternates == home_group, (route, pages[route].alternates)
+    assert targets <= pages[route].hrefs, (route, targets - pages[route].hrefs)
+groups = {'': home_group, 'en/': home_group, 'zh/': home_group, **{route: alternates for route in directory_targets}}
 for entry in entries:
     route = entry.findtext('s:loc', namespaces=NS)[len(BASE):]
     links = {link.attrib['hreflang']: link.attrib['href'] for link in entry.findall('x:link', NS)}
-    assert links == pairs.get(route, {}), (route, links)
-for route in ('rede.html', 'network-en.html'):
-    assert {'en/', 'https://aldenirfilho.github.io/realmetaverso/en/'} <= pages[route].hrefs, route
+    assert links == groups.get(route, {}), (route, links)
+for route in directory_targets:
+    assert {'en/', 'zh/', 'https://aldenirfilho.github.io/realmetaverso/en/', 'https://aldenirfilho.github.io/realmetaverso/zh/'} <= pages[route].hrefs, route
 assert '../network-en.html' in pages['en/'].hrefs
+assert '../network-zh.html' in pages['zh/'].hrefs
 home = pages['']
-assert {'rede.html', 'network-en.html'} <= home.hrefs
+assert {'rede.html', 'network-en.html', 'network-zh.html'} <= home.hrefs
 assert TARGETS - {BASE, 'https://aldenirfilho.github.io/aldenirmed89/'} <= home.hrefs
 assert 'noindex' in Page('404.html').meta['robots'].lower()
 token = ROOT / 'googled977a29a2684ac0d.html'
 assert token.read_text().strip() == 'google-site-verification: ' + token.name
-print(f'PASS: {len(PUBLIC)} public URLs; unique titles and descriptions; canonical and OG; reciprocal PT/EN hreflang; public links; 404 and verification excluded.')
+print(f'PASS: {len(PUBLIC)} public URLs; unique titles and descriptions; canonical and OG; reciprocal PT/EN/zh-Hans hreflang; public links; 404 and verification excluded.')
